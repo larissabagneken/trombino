@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>trombinoscope</title>
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+
+<body>
+    <nav class="navbar">
+            <a href="#" class="navbar-brand">cVitea</a>
+        <button id="theme-toggle" class="btn btn-outline" style="padding: 0.5rem 1rem;">
+            <span class="dark-icon"> Mode Clair</span>
+            <span class="light-icon" style="display:none;"> Mode Sombre</span>
+        </button>
+    </nav>
+    <header class="heroe">
+        <div class="container hero-content">
+            <h1 class="hero-title">Interactive Group CVs for High-Impact Teams</h1>
+            <p class="text-p">
+                Decouvrez les profils de notre equipes de developpeurs "the legends"
+            </p>
+        </div>
+    </header>
+
+    <script>
+       const TogglerTheme = document.querySelector('#theme-toggle');
+       const dark_icon = document.querySelector('.dark-icon');
+       const light_icon = document.querySelector('.light-icon');
+       const body = document.querySelector('body');
+
+       const theme = localStorage.getItem('theme');
+       if (theme === 'light') {
+           body.classList.add('light-mode');
+           dark_icon.style.display = "block";
+           light_icon.style.display = "none";
+       }
+
+       TogglerTheme.addEventListener('click',function () {
+        if (body.classList.contains('light-mode')) {
+            body.classList.remove('light-mode');
+            dark_icon.style.display = "none";
+            light_icon.style.display = "block";
+            localStorage.setItem('theme', 'dark');
+        }else{
+            body.classList.add('light-mode');
+            dark_icon.style.display = "block";
+            light_icon.style.display = "none";
+            localStorage.setItem('theme', 'light');
+        }
+       })
+    </script>
+
+    <main>
+        <div class="container ">
+            <div class="center" >
+                <h2 class="title" style="font-size: larger;">Notre Equipe</h2>
+            </div>
+            <div class="grid bento" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+                
+            </div>
+        </div>
+    </main>
+    <script src="./js/profile_provider.js" type="module"></script>
+    <footer class="footer">
+
+    </footer>
+</body>
+
+</html>

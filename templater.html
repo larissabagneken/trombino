@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cVitea Design System - Templates</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <!-- Hero Section Demo -->
+    <header class="section"
+        style="background: linear-gradient(rgba(13, 27, 30, 0.8), rgba(13, 27, 30, 0.8)), url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=2000') center/cover;">
+        <div class="container">
+            <nav class="navbar" style="margin-bottom: var(--spacing-xl);">
+                <a href="#" class="navbar-brand">cVitea</a>
+                <ul class="nav-menu">
+                    <li><a href="#" class="nav-link active">Network</a></li>
+                    <li><a href="#" class="nav-link">Projects</a></li>
+                    <li><a href="#" class="nav-link">Insights</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="#" class="btn btn-outline">Get in Touch</a>
+                </div>
+            </nav>
+
+            <div class="hero-content" style="max-width: 800px;">
+                <h3
+                    style="text-transform: uppercase; letter-spacing: 2px; color: var(--text-muted); font-size: 0.875rem;">
+                    Next-Gen Professional Branding</h3>
+                <h1 class="hero-title">Interactive Group CVs for High-Impact Teams</h1>
+                <p class="text-p">
+                    cVitea redefines professional storytelling by blending multimedia,
+                    deep insights, and collaborative profiles into a single, cohesive digital experience.
+                </p>
+                <div class="btn-group flex" style="gap: var(--spacing-sm);">
+                    <a href="#" class="btn btn-primary">Start Collaborating</a>
+                    <a href="#" class="btn btn-outline">View Demo</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Component Library -->
+    <main class="section">
+        <div class="container">
+            <h2
+                style="border-bottom: 1px solid var(--border-color); padding-bottom: var(--spacing-sm); margin-bottom: var(--spacing-lg);">
+                Base Components Library</h2>
+
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+
+                <!-- Buttons & Links -->
+                <div class="media-container">
+                    <h3>Buttons & Links</h3>
+                    <div class="flex" style="flex-direction: column; gap: var(--spacing-sm); align-items: flex-start;">
+                        <button class="btn btn-primary">Primary Button (.btn-primary)</button>
+                        <button class="btn btn-outline">Outline Button (.btn-outline)</button>
+                        <a href="#" class="link">Standard Link (.link)</a>
+                    </div>
+                </div>
+
+                <!-- Typography -->
+                <div class="media-container">
+                    <h3>Typography</h3>
+                    <p class="text-p">
+                        This is a paragraph using the <strong>.text-p</strong> class. It has optimized line-height,
+                        color, and font-size for readability.
+                    </p>
+                    <p class="text-p" style="font-size: 0.875rem;">Small muted text can also be used.</p>
+                </div>
+
+                <!-- Layout -->
+                <div class="media-container">
+                    <h3>Container & Layout</h3>
+                    <p class="text-p">Use <strong>.container</strong> to center content and <strong>.flex</strong> or
+                        <strong>.grid</strong> for alignment.</p>
+                    <div class="flex-between"
+                        style="background: rgba(255,255,255,0.05); padding: 10px; border-radius: 4px;">
+                        <span>Left</span>
+                        <span>Right (Flex-Between)</span>
+                    </div>
+                </div>
+
+                <!-- Video Example -->
+                <div class="media-container">
+                    <h3>Video Component</h3>
+                    <video controls>
+                        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <!-- Audio Example -->
+                <div class="media-container">
+                    <h3>Audio Component</h3>
+                    <audio controls>
+                        <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+</body>
+
+</html>
