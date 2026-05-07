@@ -313,8 +313,36 @@ audio {
 .bento {
     gap: var(--spacing-md);
     padding: var(--spacing-md) 0;
+
 }
 
+/* --- LE MENU MOBILE --- */
+.mobile-menu {
+    display: none; /* Caché par défaut */
+    flex-direction: column;
+    position: fixed; /* Reste en haut même si on scroll */
+    top: 70px; /* Ajuste selon la hauteur de ta navbar */
+    left: 0;
+    width: 100%;
+    background-color: #1a1a1a !important; /* Couleur sombre forcée */
+    padding: 20px;
+    z-index: 9999; /* Au-dessus de TOUT */
+    border-bottom: 2px solid var(--primary);
+}
+
+/* Quand on clique sur le bento */
+.mobile-menu.open {
+    display: flex !important;
+}
+
+/* Les liens à l'intérieur */
+.mobile-menu .nav-link {
+    color: white !important;
+    padding: 15px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    border-bottom: 1px solid #333;
+}
 /* ==============================================
    RESPONSIVE
    ============================================== */

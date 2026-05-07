@@ -25,6 +25,13 @@ function formatTime(seconds) {
   return `${m}:${s}`;
 }
 
+/** Ajuste les chemins locaux car la page est dans /pages/ */
+const fixPath = (path) => {
+  if (!path) return "";
+  if (path.startsWith("http")) return path;
+  return "../" + path;
+};
+
 /** Récupère l'index de la section active selon le temps vidéo courant */
 function getActiveSessionIndex(sections, currentTime) {
   let active = 0;
@@ -43,14 +50,12 @@ if (!profile) {
 } else {
   buildPage(profile);
 }
-
 function buildPage(profile) {
   // ── 1. Hero ──────────────────────────────────────────────────────────────
-
   document.title = `${profile.name} — cVitea`;
 
   document.getElementById("back-btn").textContent = t("back");
-  document.getElementById("profile-avatar").src = profile.photo;
+  document.getElementById("profile-avatar").src = fixPath(profile.photo);
   document.getElementById("profile-avatar").alt = profile.name;
   document.getElementById("profile-name").textContent = profile.name;
   document.getElementById("profile-job-title").textContent = profile.title[lang];
@@ -65,38 +70,54 @@ function buildPage(profile) {
   });
 
   // ── 2. Video ─────────────────────────────────────────────────────────────
-
   const video = document.getElementById("profile-video");
-  document.getElementById("video-source").src = profile.video;
+  document.getElementById("video-source").src = fixPath(profile.video);
   video.load();
 
   // ── 3. Sessions ──────────────────────────────────────────────────────────
-
   const sections = profile.sections;
   const navSections = document.getElementById("nav-sections");
+  const mobileMenu = document.getElementById("mobile-menu"); // Le conteneur du bento
   const tabsContainer = document.getElementById("session-tabs");
   const progressContainer = document.getElementById("session-progress");
   const sessionsPanel = document.getElementById("sessions-panel");
   const contentArea = document.getElementById("section-content-area");
 
-  // Build navbar links + tabs + progress segments + side cards + content panels
+  // Vider le menu mobile au cas où (évite les doublons au refresh)
+  if (mobileMenu) mobileMenu.innerHTML = "";
+
   sections.forEach((sec, idx) => {
     const title = sec.title[lang];
     const items = sec.content[lang] || [];
 
-    // ── Navbar link ──────────────────────────────────────────────────────
+    // ── Création du lien (Logique commune) ──────────────────────────────────
+    const createNavLink = (isMobile = false) => {
+      const link = document.createElement("a");
+      link.href = "#";
+      link.className = "nav-link" + (idx === 0 ? " active" : "");
+      link.textContent = title;
+      link.dataset.idx = idx;
+      link.addEventListener("click", (e) => {
+        e.preventDefault();
+        activateSession(idx);
+        // Si c'est le menu mobile, on le ferme après clic
+        if (isMobile && mobileMenu) {
+          mobileMenu.classList.remove('open');
+          document.getElementById('hamburger-btn').classList.remove('open');
+        }
+      });
+      return link;
+    };
+
+    // Ajout à la barre de navigation PC
     const navItem = document.createElement("li");
-    const navLink = document.createElement("a");
-    navLink.href = "#";
-    navLink.className = "nav-link" + (idx === 0 ? " active" : "");
-    navLink.textContent = title;
-    navLink.dataset.idx = idx;
-    navLink.addEventListener("click", (e) => {
-      e.preventDefault();
-      activateSession(idx);
-    });
-    navItem.appendChild(navLink);
+    navItem.appendChild(createNavLink(false));
     navSections.appendChild(navItem);
+
+    // AJOUT AU MENU BENTO (Mobile)
+    if (mobileMenu) {
+      mobileMenu.appendChild(createNavLink(true));
+    }
 
     // ── Tab (below video) ────────────────────────────────────────────────
     const tab = document.createElement("button");
@@ -118,7 +139,6 @@ function buildPage(profile) {
     const card = document.createElement("div");
     card.className = "session-card" + (idx === 0 ? " active" : "");
     card.dataset.idx = idx;
-
     const previewText = buildPreviewText(items, lang);
     card.innerHTML = `
       <div class="session-card-header">
@@ -159,22 +179,17 @@ function buildPage(profile) {
       });
       panel.appendChild(grid);
     }
-
     contentArea.appendChild(panel);
   });
 
   // ── 4. Footer ────────────────────────────────────────────────────────────
-
   document.getElementById("footer-copy").textContent = t("footer");
 
-  // ── 5. Video time → auto-highlight sessions ───────────────────────────
-
+  // ── 5. Video time sync ──────────────────────────────────────────────────
   video.addEventListener("timeupdate", () => {
     const idx = getActiveSessionIndex(sections, video.currentTime);
-    highlightSession(idx, false); // don't seek video
+    highlightSession(idx);
   });
-
-  // ── 6. First session active by default ──────────────────────────────────
 
   activateSession(0);
 }
@@ -243,6 +258,13 @@ function highlightSession(idx) {
   document.querySelectorAll(".section-content-panel").forEach((el) => {
     el.classList.toggle("active", +el.dataset.idx === idx);
   });
+
+  const videoWrapper = document.querySelector(".video-wrapper");
+  if (videoWrapper) {
+    videoWrapper.classList.remove("pulse");
+    void videoWrapper.offsetWidth;
+    videoWrapper.classList.add("pulse");
+  }
 }
 
 // ─── Content card builder ─────────────────────────────────────────────────────
@@ -267,7 +289,7 @@ function buildContentCard(item) {
   }
 
   if (item.image) {
-    html += `<img class="project-img" src="${item.image}" alt="${item.title || ""}">`;
+    html += `<img class="project-img" src="${fixPath(item.image)}" alt="${item.title || ""}">`;
   }
 
   card.innerHTML = html;
