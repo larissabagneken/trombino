@@ -17,13 +17,48 @@ if (active_profile) {
     const header = document.createElement('header');
     header.className = 'container section';
     header.innerHTML = `
-        <h1 class="hero-title">${active_profile.name}</h1>
-        <h3 class="hero-tag">${active_profile.title[lang]}</h3>
-        <p class="text-p">${active_profile.description[lang]}</p>
-        <div class="media-container" style="max-width: 300px;">
-            <img src="${active_profile.photo}" alt="${active_profile.name}" style="width: 100%; border-radius: var(--radius-md);">
-        </div>
-    `;
+    <h1 class="hero-title">${active_profile.name}</h1>
+
+    <h3 class="hero-tag">
+        ${active_profile.title[lang]}
+    </h3>
+
+    <p class="text-p">
+        ${active_profile.description[lang]}
+    </p>
+
+    <div class="media-container" style="max-width: 300px; margin-bottom: 2rem;">
+        <img 
+            src="${active_profile.photo}" 
+            alt="${active_profile.name}" 
+            style="
+                width: 100%;
+                border-radius: var(--radius-md);
+            "
+        >
+    </div>
+
+    <div class="media-container" style="margin-top: var(--spacing-md);">
+        
+        <video
+            id="profile-video"
+            controls
+            poster="${active_profile.photo}"
+            style="
+                width: 100%;
+                border-radius: var(--radius-md);
+            "
+        >
+            <source 
+                src="${active_profile.video}" 
+                type="video/mp4"
+            >
+
+            Votre navigateur ne supporte pas la vidéo.
+        </video>
+
+    </div>
+`;
     container.appendChild(header);
 
     // Render Sections
