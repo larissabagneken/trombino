@@ -39,7 +39,7 @@
         "fr": "Conception de solutions numériques évolutives axées sur la performance et l'expérience utilisateur.",
         "en": "Crafting scalable digital solutions with a focus on performance and user experience."
       },
-      "video": "https://www.w3schools.com/html/movie.mp4",
+      "video": "assets/videos/joel.mp4",
       "sections": [
         {
           "id": "academy",
@@ -145,6 +145,112 @@
         }
       ]
     },
+
+    {
+  "id": "joel",
+  "name": "Joel",
+  "title": {
+    "fr": "Développeur Fullstack Python & Java",
+    "en": "Fullstack Python & Java Developer"
+  },
+  "photo": "assets/images/joel.jpg",
+  "skills": ["Python", "Java", "Django", "Spring"],
+  "description": {
+    "fr": "Développeur passionné spécialisé dans la création d'applications et sites web modernes et performants.",
+    "en": "Passionate developer focused on building modern and high-performance applications."
+  },
+  "video": "assets/videos/joel.mp4",
+  "sections": [
+    {
+      "id": "academy",
+      "title": {
+        "fr": "Académie",
+        "en": "Academy"
+      },
+      "timestamp": 0,
+      "content": {
+        "fr": [
+          {
+            "institution": "Université de Yaoundé 1 / ICT4D",
+            "degree": "Développement Logiciel",
+            "period": "2026 — Présent",
+            "tags": ["Python", "Java", "Flutter", "Web", "Mobile"]
+          }
+        ],
+        "en": [
+          {
+            "institution": "University  of Yaoundé 1 / ICT4D",
+            "degree": "Software Development",
+            "period": "2026 — Present",
+            "tags": ["Python", "Java", "Flutter", "Web", "Mobile"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "profession",
+      "title": {
+        "fr": "Profession",
+        "en": "Profession"
+      },
+      "timestamp": 30,
+      "content": {
+        "fr": [
+          {
+            "company": "Projet Personnel",
+            "role": "Développeur Full-Stack",
+            "period": "Présent",
+            "description": "Création d'applications mobiles et web modernes avec Flutter et React ainsi que Python et Java."
+          }
+        ],
+        "en": [
+          {
+            "company": "Personal Project",
+            "role": "Full-Stack Developer",
+            "period": "Present",
+            "description": "Building modern mobile and web applications using Flutter and React."
+          }
+        ]
+      }
+    },
+    {
+      "id": "experience",
+      "title": {
+        "fr": "Expérience",
+        "en": "Experience"
+      },
+      "timestamp": 60,
+      "content": {
+        "fr": [{"description": "Expérience en développement de projets personnels et contributions à des projets open-source sur GitHub."}],
+        "en": [ {"description": "Experience in developing personal projects and contributing to open-source projects on GitHub."}]
+      }
+    },
+    {
+      "id": "projects",
+      "title": {
+        "fr": "Projets",
+        "en": "Projects"
+      },
+      "timestamp": 120,
+      "content": {
+        "fr": [
+          {
+            "title": "Mon App Portfolio (cVitea)",
+            "category": "HTML/CSS/JS",
+            "image": "assets/images/project1.jpg"
+          }
+        ],
+        "en": [
+          {
+            "title": "My Portfolio App (cVitea)",
+            "category": "HTML/CSS/JS",
+            "image": "assets/images/project1.jpg"
+          }
+        ]
+      }
+    }
+  ]
+},
     {
       "id": "elena",
       "name": "Elena",

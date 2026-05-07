@@ -243,6 +243,13 @@ function highlightSession(idx) {
   document.querySelectorAll(".section-content-panel").forEach((el) => {
     el.classList.toggle("active", +el.dataset.idx === idx);
   });
+    const videoWrapper = document.querySelector(".video-wrapper");
+
+    videoWrapper.classList.remove("pulse");
+
+    void videoWrapper.offsetWidth;
+
+    videoWrapper.classList.add("pulse");
 }
 
 // ─── Content card builder ─────────────────────────────────────────────────────
