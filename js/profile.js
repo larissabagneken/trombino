@@ -156,7 +156,7 @@ function buildPage(profile) {
 
   video.addEventListener("timeupdate", () => {
     const idx = getActiveSessionIndex(sections, video.currentTime);
-    highlightSession(idx, false); // don't seek video
+    highlightSession(idx);
   });
 
   // ── 6. First session active by default ──────────────────────────────────
