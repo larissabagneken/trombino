@@ -73,15 +73,30 @@ function buildPage(profile) {
   // ── 3. Sessions ──────────────────────────────────────────────────────────
 
   const sections = profile.sections;
+  const navSections = document.getElementById("nav-sections");
   const tabsContainer = document.getElementById("session-tabs");
   const progressContainer = document.getElementById("session-progress");
   const sessionsPanel = document.getElementById("sessions-panel");
   const contentArea = document.getElementById("section-content-area");
 
-  // Build tabs + progress segments + side cards + content panels
+  // Build navbar links + tabs + progress segments + side cards + content panels
   sections.forEach((sec, idx) => {
     const title = sec.title[lang];
     const items = sec.content[lang] || [];
+
+    // ── Navbar link ──────────────────────────────────────────────────────
+    const navItem = document.createElement("li");
+    const navLink = document.createElement("a");
+    navLink.href = "#";
+    navLink.className = "nav-link" + (idx === 0 ? " active" : "");
+    navLink.textContent = title;
+    navLink.dataset.idx = idx;
+    navLink.addEventListener("click", (e) => {
+      e.preventDefault();
+      activateSession(idx);
+    });
+    navItem.appendChild(navLink);
+    navSections.appendChild(navItem);
 
     // ── Tab (below video) ────────────────────────────────────────────────
     const tab = document.createElement("button");
@@ -167,6 +182,11 @@ function buildPage(profile) {
 // ─── Session activation ───────────────────────────────────────────────────────
 
 function activateSession(idx, seekVideo = true) {
+  // Update navbar links
+  document.querySelectorAll(".nav-link").forEach((el) => {
+    el.classList.toggle("active", +el.dataset.idx === idx);
+  });
+
   // Update tabs
   document.querySelectorAll(".session-tab").forEach((el) => {
     el.classList.toggle("active", +el.dataset.idx === idx);
@@ -205,6 +225,9 @@ function activateSession(idx, seekVideo = true) {
 
 /** Highlight without seeking video (called from timeupdate) */
 function highlightSession(idx) {
+  document.querySelectorAll(".nav-link").forEach((el) => {
+    el.classList.toggle("active", +el.dataset.idx === idx);
+  });
   document.querySelectorAll(".session-tab").forEach((el) => {
     el.classList.toggle("active", +el.dataset.idx === idx);
   });
