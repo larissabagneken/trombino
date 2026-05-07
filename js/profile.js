@@ -25,6 +25,13 @@ function formatTime(seconds) {
   return `${m}:${s}`;
 }
 
+/** Ajuste les chemins locaux car la page est dans /pages/ */
+const fixPath = (path) => {
+  if (!path) return "";
+  if (path.startsWith("http")) return path;
+  return "../" + path;
+};
+
 /** Récupère l'index de la section active selon le temps vidéo courant */
 function getActiveSessionIndex(sections, currentTime) {
   let active = 0;
@@ -50,7 +57,7 @@ function buildPage(profile) {
   document.title = `${profile.name} — cVitea`;
 
   document.getElementById("back-btn").textContent = t("back");
-  document.getElementById("profile-avatar").src = profile.photo;
+  document.getElementById("profile-avatar").src = fixPath(profile.photo);
   document.getElementById("profile-avatar").alt = profile.name;
   document.getElementById("profile-name").textContent = profile.name;
   document.getElementById("profile-job-title").textContent = profile.title[lang];
@@ -67,7 +74,7 @@ function buildPage(profile) {
   // ── 2. Video ─────────────────────────────────────────────────────────────
 
   const video = document.getElementById("profile-video");
-  document.getElementById("video-source").src = profile.video;
+  document.getElementById("video-source").src = fixPath(profile.video);
   video.load();
 
   // ── 3. Sessions ──────────────────────────────────────────────────────────
@@ -243,13 +250,13 @@ function highlightSession(idx) {
   document.querySelectorAll(".section-content-panel").forEach((el) => {
     el.classList.toggle("active", +el.dataset.idx === idx);
   });
-    const videoWrapper = document.querySelector(".video-wrapper");
 
+  const videoWrapper = document.querySelector(".video-wrapper");
+  if (videoWrapper) {
     videoWrapper.classList.remove("pulse");
-
     void videoWrapper.offsetWidth;
-
     videoWrapper.classList.add("pulse");
+  }
 }
 
 // ─── Content card builder ─────────────────────────────────────────────────────
@@ -274,7 +281,7 @@ function buildContentCard(item) {
   }
 
   if (item.image) {
-    html += `<img class="project-img" src="${item.image}" alt="${item.title || ""}">`;
+    html += `<img class="project-img" src="${fixPath(item.image)}" alt="${item.title || ""}">`;
   }
 
   card.innerHTML = html;
