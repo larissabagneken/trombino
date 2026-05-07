@@ -2,13 +2,25 @@
   "collective": {
     "name": "cVitea",
     "hero": {
-      "title": "Interactive Group CVs for High-Impact Teams",
-      "subtitle": "cVitea redefines professional storytelling by blending multimedia, deep insights, and collaborative profiles into a single, cohesive digital experience.",
+      "title": {
+        "fr": "CV Interactifs pour Équipes à Haut Impact",
+        "en": "Interactive Group CVs for High-Impact Teams"
+      },
+      "subtitle": {
+        "fr": "cVitea redéfinit le storytelling professionnel en mélangeant multimédia, insights profonds et profils collaboratifs en une seule expérience numérique cohérente.",
+        "en": "cVitea redefines professional storytelling by blending multimedia, deep insights, and collaborative profiles into a single, cohesive digital experience."
+      },
       "background": "https://lh3.googleusercontent.com/aida-public/AB6AXuDk5da4TK05zqo3HA38gUuMDJvffxjypyNHiW8F6Se_z8TW_gJIxrrvp7BXiw0N96K2_ApjlbqhwCHUWgqizygYfLWFT9LxWZJd4jkOuoUctbBvMZ76PdfSRM8Tzhxv5y12f3KMP8J7rDX20-3DrxgOcSZNmnJTAh2S8BedrWJa7Yt-AS_DXITyF9AHZAUiUnEtzJR8n6Ho0ATswKvTZLgyOs5-xTLOCDLxSXQ3kTLOsNOqWiAihKEwvuutNOjpxyM6GWGqX7rxdP1S"
     },
     "video": {
-      "title": "The Collective Vision",
-      "description": "Experience the team's synergy through our unified multimedia showcase. One vision, multiple voices.",
+      "title": {
+        "fr": "La Vision Collective",
+        "en": "The Collective Vision"
+      },
+      "description": {
+        "fr": "Découvrez la synergie de l'équipe à travers notre vitrine multimédia unifiée. Une vision, plusieurs voix.",
+        "en": "Experience the team's synergy through our unified multimedia showcase. One vision, multiple voices."
+      },
       "url": "https://www.w3schools.com/html/mov_bbb.mp4",
       "thumbnail": "https://lh3.googleusercontent.com/aida-public/AB6AXuCRPy2UVJBWue1j3NVM5zc1FUoGXRb44rVutGOKw82oG35VnrWQR7f4qPwGkokV3DEbhq0Xiej9iK9odyGNMllv9DLcQY5NAOkC-0TRnAcIhbkdPY2k-sM7hwYgV45X04uuAU8y_Gsd_gnjpyD40Xx1_lykgDQRTeOQXtnxO6fql6rvBJf94JNYZlL4LVZuSYF_Vv8jGO8TvZSTFEdubMcItfnyOhYbBIaBaYjD1yLyIPgVPKCjds67OM3wsKJ3hgpWwON8gI_fcnN3"
     }
@@ -17,108 +29,183 @@
     {
       "id": "joe",
       "name": "Joe",
-      "title": "Full-Stack Developer",
+      "title": {
+        "fr": "Développeur Full-Stack",
+        "en": "Full-Stack Developer"
+      },
       "photo": "https://lh3.googleusercontent.com/aida-public/AB6AXuAQn1Zpdc90UJP_3O2IuAYd7qyd1WCYW_hmCW_8AvqmnB-VJRzCVYzbS1CCMt-renoLiFqMkfJy3v3OkSm8ETexYokaAMj_hVUI7h3ITt0Lu4UpEhWqNHKCV02M6CvtzWftpUzsGmnnlr11y-_EMMTcP1iMHfQf69RrOVejk3S1u0Rp19IJAqyTDYtsg2m6CEtp8tl-jOdyIxk89HLwHCOXLF-RYYbEUCreFUAQSwwUK_d0_-1vRmZ9jfoS6jekoE4V3oVQKKHpRCN4",
       "skills": ["React", "Node.js", "TypeScript"],
-      "description": "Crafting scalable digital solutions with a focus on performance and user experience.",
+      "description": {
+        "fr": "Conception de solutions numériques évolutives axées sur la performance et l'expérience utilisateur.",
+        "en": "Crafting scalable digital solutions with a focus on performance and user experience."
+      },
       "video": "https://www.w3schools.com/html/movie.mp4",
       "sections": [
         {
           "id": "academy",
-          "title": "Academy",
+          "title": {
+            "fr": "Académie",
+            "en": "Academy"
+          },
           "timestamp": 0,
-          "content": [
-            {
-              "institution": "Stanford University",
-              "degree": "Master of Digital Media",
-              "period": "2018 — 2020",
-              "tags": ["Human-Computer Interaction", "Data Ethics"]
-            }
-          ]
+          "content": {
+            "fr": [
+              {
+                "institution": "Université de Stanford",
+                "degree": "Master en Médias Numériques",
+                "period": "2018 — 2020",
+                "tags": ["Interaction Homme-Machine", "Éthique des Données"]
+              }
+            ],
+            "en": [
+              {
+                "institution": "Stanford University",
+                "degree": "Master of Digital Media",
+                "period": "2018 — 2020",
+                "tags": ["Human-Computer Interaction", "Data Ethics"]
+              }
+            ]
+          }
         },
         {
           "id": "profession",
-          "title": "Profession",
+          "title": {
+            "fr": "Profession",
+            "en": "Profession"
+          },
           "timestamp": 30,
-          "content": [
-            {
-              "company": "Lumina Tech Group",
-              "role": "Lead Creative Strategist",
-              "period": "Present",
-              "description": "Spearheading brand architecture and digital experience strategy for Fortune 500 clients."
-            }
-          ]
+          "content": {
+            "fr": [
+              {
+                "company": "Lumina Tech Group",
+                "role": "Stratège Créatif Principal",
+                "period": "Présent",
+                "description": "Direction de l'architecture de marque et de la stratégie d'expérience numérique pour des clients du Fortune 500."
+              }
+            ],
+            "en": [
+              {
+                "company": "Lumina Tech Group",
+                "role": "Lead Creative Strategist",
+                "period": "Present",
+                "description": "Spearheading brand architecture and digital experience strategy for Fortune 500 clients."
+              }
+            ]
+          }
         },
         {
           "id": "experience",
-          "title": "Experience",
+          "title": {
+            "fr": "Expérience",
+            "en": "Experience"
+          },
           "timestamp": 60,
-          "content": [
-            {
-              "company": "Vertex Interactive",
-              "role": "Senior Product Designer",
-              "period": "2019 — 2021",
-              "description": "Managed a team of 5 designers to launch a revolutionary fintech app."
-            }
-          ]
+          "content": {
+            "fr": [
+              {
+                "company": "Vertex Interactive",
+                "role": "Senior Product Designer",
+                "period": "2019 — 2021",
+                "description": "Gestion d'une équipe de 5 designers pour le lancement d'une application fintech révolutionnaire."
+              }
+            ],
+            "en": [
+              {
+                "company": "Vertex Interactive",
+                "role": "Senior Product Designer",
+                "period": "2019 — 2021",
+                "description": "Managed a team of 5 designers to launch a revolutionary fintech app."
+              }
+            ]
+          }
         },
         {
           "id": "projects",
-          "title": "Projects",
+          "title": {
+            "fr": "Projets",
+            "en": "Projects"
+          },
           "timestamp": 120,
-          "content": [
-            {
-              "title": "The Horizon Dashboard",
-              "category": "UI/UX & STRATEGY",
-              "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCRPy2UVJBWue1j3NVM5zc1FUoGXRb44rVutGOKw82oG35VnrWQR7f4qPwGkokV3DEbhq0Xiej9iK9odyGNMllv9DLcQY5NAOkC-0TRnAcIhbkdPY2k-sM7hwYgV45X04uuAU8y_Gsd_gnjpyD40Xx1_lykgDQRTeOQXtnxO6fql6rvBJf94JNYZlL4LVZuSYF_Vv8jGO8TvZSTFEdubMcItfnyOhYbBIaBaYjD1yLyIPgVPKCjds67OM3wsKJ3hgpWwON8gI_fcnN3"
-            }
-          ]
+          "content": {
+            "fr": [
+              {
+                "title": "Le Tableau de Bord Horizon",
+                "category": "UI/UX & STRATÉGIE",
+                "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCRPy2UVJBWue1j3NVM5zc1FUoGXRb44rVutGOKw82oG35VnrWQR7f4qPwGkokV3DEbhq0Xiej9iK9odyGNMllv9DLcQY5NAOkC-0TRnAcIhbkdPY2k-sM7hwYgV45X04uuAU8y_Gsd_gnjpyD40Xx1_lykgDQRTeOQXtnxO6fql6rvBJf94JNYZlL4LVZuSYF_Vv8jGO8TvZSTFEdubMcItfnyOhYbBIaBaYjD1yLyIPgVPKCjds67OM3wsKJ3hgpWwON8gI_fcnN3"
+              }
+            ],
+            "en": [
+              {
+                "title": "The Horizon Dashboard",
+                "category": "UI/UX & STRATEGY",
+                "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCRPy2UVJBWue1j3NVM5zc1FUoGXRb44rVutGOKw82oG35VnrWQR7f4qPwGkokV3DEbhq0Xiej9iK9odyGNMllv9DLcQY5NAOkC-0TRnAcIhbkdPY2k-sM7hwYgV45X04uuAU8y_Gsd_gnjpyD40Xx1_lykgDQRTeOQXtnxO6fql6rvBJf94JNYZlL4LVZuSYF_Vv8jGO8TvZSTFEdubMcItfnyOhYbBIaBaYjD1yLyIPgVPKCjds67OM3wsKJ3hgpWwON8gI_fcnN3"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "elena",
       "name": "Elena",
-      "title": "Creative Director",
-      "photo": "https://lh3.googleusercontent.com/aida-public/AB6AXuD7W2j__aNpRfxgufGydxOTVWL_3Yb2N8VzWpAIxUv6pVBK0nIXCwZ8PXXc7fZoGH4_cKJQUbIprVYL-heXnsQ1LBnJctymGC-jAbq1qxiuLJNLZzpOf4XqqlJ_9SakYQMmyKcS4PJNvDGNETW_nHuaOfbB0CPZYzD9fW79jb5IQbuFn-suUde3n5ko6DaI7XO_HjOskw11MbYKWNTVSOSGgcgN4i5dwuzGxASBn-lxK1F9f3J6RHfcmRYNEQgmDU7a1QJr7aVpLkQO",
+      "title": {
+        "fr": "Directrice Créative",
+        "en": "Creative Director"
+      },
+      "photo": "https://lh3.googleusercontent.com/aida-public/AB6AXuD7W2j__aNpRfxgufGydxOTVWL_3Yb2N8VzWpAIxUv6pVBK0nIXCwZ8PXXc7fZoGH4_cKJQUbIprVYL-heXnsQ1LBJctymGC-jAbq1qxiuLJNLZzpOf4XqqlJ_9SakYQMmyKcS4PJNvDGNETW_nHuaOfbB0CPZYzD9fW79jb5IQbuFn-suUde3n5ko6DaI7XO_HjOskw11MbYKWNTVSOSGgcgN4i5dwuzGxASBn-lxK1F9f3J6RHfcmRYNEQgmDU7a1QJr7aVpLkQO",
       "skills": ["Branding", "Strategy", "Visual Design"],
-      "description": "Bringing creative visions to life through strategic storytelling.",
+      "description": {
+        "fr": "Donner vie aux visions créatives grâce au storytelling stratégique.",
+        "en": "Bringing creative visions to life through strategic storytelling."
+      },
       "video": "https://www.w3schools.com/html/mov_bbb.mp4",
       "sections": [
-        { "id": "academy", "title": "Academy", "timestamp": 0, "content": [] },
-        { "id": "profession", "title": "Profession", "timestamp": 45, "content": [] },
-        { "id": "experience", "title": "Experience", "timestamp": 90, "content": [] },
-        { "id": "projects", "title": "Projects", "timestamp": 150, "content": [] }
+        { "id": "academy", "title": { "fr": "Académie", "en": "Academy" }, "timestamp": 0, "content": { "fr": [], "en": [] } },
+        { "id": "profession", "title": { "fr": "Profession", "en": "Profession" }, "timestamp": 45, "content": { "fr": [], "en": [] } },
+        { "id": "experience", "title": { "fr": "Expérience", "en": "Experience" }, "timestamp": 90, "content": { "fr": [], "en": [] } },
+        { "id": "projects", "title": { "fr": "Projets", "en": "Projects" }, "timestamp": 150, "content": { "fr": [], "en": [] } }
       ]
     },
     {
       "id": "marcus",
       "name": "Marcus",
-      "title": "Data Scientist",
+      "title": {
+        "fr": "Data Scientist",
+        "en": "Data Scientist"
+      },
       "photo": "https://lh3.googleusercontent.com/aida-public/AB6AXuDt19NDwYT418-YwvX-HKQmxZ5Laf2OdX1q2wZfElcozHvg72og4gz-0GasFP3ymdozDioUqC3JB-NTk-EmUWnbMc757baYLqf1GWijTVAn8Gm5jErgASbE68nUeb8toegCY5Nz2mvZ3xUWqHdbSLsefGuWMbc_QDp_MbDLaP0wEUgqbKkBGHL5oCgdkmlVAGYaS4QFMxLD2wQMjxg-Dk9BllvvTzQbiOOIqmXL6xz_FaiB9M6R5J2Wy0CiwrP0M-VSrj_CQ4-fdsbF",
       "skills": ["Python", "ML", "SQL"],
-      "description": "Decoding complex data patterns to drive business intelligence.",
+      "description": {
+        "fr": "Décoder des modèles de données complexes pour stimuler l'intelligence d'affaires.",
+        "en": "Decoding complex data patterns to drive business intelligence."
+      },
       "video": "https://www.w3schools.com/html/movie.mp4",
       "sections": [
-        { "id": "academy", "title": "Academy", "timestamp": 0, "content": [] },
-        { "id": "profession", "title": "Profession", "timestamp": 30, "content": [] },
-        { "id": "experience", "title": "Experience", "timestamp": 75, "content": [] },
-        { "id": "projects", "title": "Projects", "timestamp": 110, "content": [] }
+        { "id": "academy", "title": { "fr": "Académie", "en": "Academy" }, "timestamp": 0, "content": { "fr": [], "en": [] } },
+        { "id": "profession", "title": { "fr": "Profession", "en": "Profession" }, "timestamp": 30, "content": { "fr": [], "en": [] } },
+        { "id": "experience", "title": { "fr": "Expérience", "en": "Experience" }, "timestamp": 75, "content": { "fr": [], "en": [] } },
+        { "id": "projects", "title": { "fr": "Projets", "en": "Projects" }, "timestamp": 110, "content": { "fr": [], "en": [] } }
       ]
     },
     {
       "id": "sarah",
       "name": "Sarah",
-      "title": "Product Manager",
+      "title": {
+        "fr": "Chef de Produit",
+        "en": "Product Manager"
+      },
       "photo": "https://lh3.googleusercontent.com/aida-public/AB6AXuDQEqKsShpFiYLwFKtrk-EO4xLl_Kb12uxdAUQWze4UotqX1GsLraCLo72qN1kCwHbMjeyGQZ1TuECRUKiTQmd60Fl5cyZ7QvnMXv2nX-yM83Hctc-HtRhtICOCaxbfq2uMKYGTNWEY06IHQX-D74y93hIb8tyuTA2gCV2InSfPkhdN5S2Kl6FPA0vKQGCigvsoAyPg1sasnEdVcIs3FRQJLT7YtgZHEY3wJowSXbgemewvw8Nd3ayIdZJuwb7K0BYaDbZGclrJPYRM",
       "skills": ["Agile", "UX", "Leadership"],
-      "description": "Leading product development with a user-centric approach.",
+      "description": {
+        "fr": "Diriger le développement de produits avec une approche centrée sur l'utilisateur.",
+        "en": "Leading product development with a user-centric approach."
+      },
       "video": "https://www.w3schools.com/html/mov_bbb.mp4",
       "sections": [
-        { "id": "academy", "title": "Academy", "timestamp": 0, "content": [] },
-        { "id": "profession", "title": "Profession", "timestamp": 20, "content": [] },
-        { "id": "experience", "title": "Experience", "timestamp": 50, "content": [] },
-        { "id": "projects", "title": "Projects", "timestamp": 140, "content": [] }
+        { "id": "academy", "title": { "fr": "Académie", "en": "Academy" }, "timestamp": 0, "content": { "fr": [], "en": [] } },
+        { "id": "profession", "title": { "fr": "Profession", "en": "Profession" }, "timestamp": 20, "content": { "fr": [], "en": [] } },
+        { "id": "experience", "title": { "fr": "Expérience", "en": "Experience" }, "timestamp": 50, "content": { "fr": [], "en": [] } },
+        { "id": "projects", "title": { "fr": "Projets", "en": "Projects" }, "timestamp": 140, "content": { "fr": [], "en": [] } }
       ]
     }
   ]

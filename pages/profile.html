@@ -5,10 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
-<body  > 
-    <p>
+<body style="background-color: var(--bg-body); color: var(--text-main);"> 
+    <nav class="navbar container">
+        <a href="../index.html" class="navbar-brand">cVitea</a>
+        <button onclick="window.toggleLanguage()" class="btn btn-outline" style="padding: 0.5rem 1rem;">
+            <span id="lang-text">...</span>
+        </button>
+    </nav>
+    <div style="display:none;">
         hello : <span class="profile"> ...</span>
-    </p>
+    </div>
+    <script>
+        const currentLang = localStorage.getItem('language') || 'fr';
+        document.querySelector('#lang-text').textContent = currentLang === 'fr' ? 'EN' : 'FR';
+    </script>
     <script src="../js/profile.js" type="module"></script>
 </body>
 </html>
