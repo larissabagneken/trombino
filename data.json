@@ -842,6 +842,133 @@
           }
         }
       ]
+    },
+    {
+      "id": "Destiny",
+      "name": "Awonti Destiny",
+      "title": {
+        "fr": "Étudiante en GL",
+        "en": "Software Engineering Student"
+      },
+      "photo": "assets/images/destiny.jpg",
+      "skills": [
+        "developement logiciel",
+        "ICT4D",
+        "Python",
+        "Java",
+        "SQL"
+      ],
+      "description": {
+        "fr": "Étudiant en L2 à l'Université de Yaoundé I, passionnée par la protection des données et le développement web.",
+        "en": "L2 student at the University of Yaoundé I, passionate about data protection and web development."
+      },
+      "video": "assets/vidéos/destiny-video.mp4",
+      "sections": [
+        {
+          "id": "intro",
+          "title": {
+            "fr": "Definition de fastAPI",
+            "en": "What is fastapi"
+          },
+          "timestamp": 0,
+          "content": {
+            "fr": [
+              {
+                "explication":"Explication en detail de fast api"
+              }
+            ],
+            "en": [
+              {
+                "explanation":"Full explanation on what fast api is"
+              }
+            ]
+          }
+        },
+        {
+          "id": "academy",
+          "title": {
+            "fr": "pour quoi fast api",
+            "en": "What does fast api means for you"
+          },
+          "timestamp": 158,
+          "content": {
+            "fr": [
+              {
+                "Details":"fast api et un web framework permetent de cree des restfull api modern"
+              }
+            ],
+            "en": [
+              {
+                "About":"fast api is web framework for building morden restfullapi"
+              }
+            ]
+          }
+        },
+        {
+          "id": "projects",
+          "title": {
+            "fr": "Architecture de fast api",
+            "en": "Fast api achitecture"
+          },
+          "timestamp": 192,
+          "content": {
+            "fr": [
+              {
+                "title": "Plateforme d'Inscription",
+                "category": "WEB & SYSTÈME",
+                "description": "Inspirée du système de l'Université de Yaoundé I."
+              },
+              {
+                "title": "Gestion des Emplois du Temps",
+                "category": "LOGICIEL",
+                "description": "Système pour professeurs et étudiants."
+              },
+              {
+                "title": "Cahier de Charges Numérique",
+                "category": "CONCEPTION",
+                "description": "Digitalisation des spécifications techniques."
+              }
+            ],
+            "en": [
+              {
+                "title": "Registration Platform",
+                "category": "WEB & SYSTEM",
+                "description": "Inspired by the University of Yaoundé I system."
+              },
+              {
+                "title": "Timetable Management",
+                "category": "SOFTWARE",
+                "description": "System for professors and students."
+              },
+              {
+                "title": "Digital Specifications",
+                "category": "DESIGN",
+                "description": "Digitization of technical specifications."
+              }
+            ]
+          }
+        },
+        {
+          "id": "conclusion",
+          "title": {
+            "fr": "Conclusion",
+            "en": "Conclusion"
+          },
+          "timestamp": 255,
+          "content": {
+            "fr": [
+              {
+                "Example": "example de logiciel utilisant fast api: netflix et uber"
+              }
+            ],
+            "en": [
+              {
+                "Example": "Example of some apps developt using fast api: netflix, uber"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 
