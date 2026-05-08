@@ -343,7 +343,15 @@
         <button onclick="window.toggleLanguage()" class="btn btn-outline" style="padding: 0.5rem 1rem;">
             <span id="lang-text">...</span>
         </button>
+
+        <!-- Bouton hamburger visible uniquement sur mobile -->
+        <button class="hamburger" id="hamburger-btn" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
     </nav>
+    <div id="mobile-menu" class="mobile-menu"></div>
 
     <!-- Profile hero (filled by JS) -->
     <header class="profile-hero">
@@ -360,7 +368,20 @@
             </div>
         </div>
     </header>
-
+ <!-- Bouton hamburger visible uniquement sur mobile -->
+        <button class="hamburger" id="hamburger-btn" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+ 
+    <!-- Menu déroulant mobile -->
+    <div class="mobile-menu" id="mobile-menu">
+        <button onclick="window.toggleLanguage()" class="btn btn-outline" style="width: 100%;">
+            <span id="lang-text-mobile">...</span>
+        </button>
+    </div>
     <!-- Video + sessions -->
     <main class="container">
         <div class="video-sessions-wrapper">
@@ -397,6 +418,7 @@
     <script>
         const currentLang = localStorage.getItem('language') || 'fr';
         document.querySelector('#lang-text').textContent = currentLang === 'fr' ? 'EN' : 'FR';
+        document.querySelector('#lang-text-mobile').textContent = currentLang === 'fr' ? 'EN' : 'FR';
     </script>
     <script src="../js/profile.js" type="module"></script>
 </body>

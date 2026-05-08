@@ -186,7 +186,6 @@ h3 {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: var(--spacing-sm) 0;
     width: 100%;
     padding: var(--spacing-sm);
 }
@@ -289,65 +288,6 @@ audio {
     font-size: larger;
 }
 
-/* --- Responsive Implementation --- */
-
-@media (max-width: 1024px) {
-    .container {
-        max-width: 900px;
-    }
-}
-
-@media (max-width: 768px) {
-    .section {
-        padding: var(--spacing-lg) 0;
-    }
-
-    .navbar {
-        flex-direction: column;
-        gap: var(--spacing-md);
-        text-align: center;
-    }
-
-    .nav-menu {
-        flex-direction: column;
-        gap: var(--spacing-sm);
-        padding: 0;
-    }
-
-    .flex-between {
-        flex-direction: column;
-        gap: var(--spacing-md);
-    }
-
-    .hero-title {
-        text-align: center;
-    }
-
-    .text-p {
-        text-align: center;
-        margin: 0 auto var(--spacing-md);
-    }
-
-    .btn-group {
-        display: flex;
-        flex-direction: column;
-        width: 100%;
-        gap: var(--spacing-sm);
-    }
-}
-
-@media (max-width: 480px) {
-    :root {
-        --spacing-md: 1rem;
-        --spacing-lg: 2rem;
-    }
-
-    .btn {
-        width: 100%;
-    }
-}
-
-
 .covered-photo {
     width: 100%;
     height: 100%;
@@ -364,7 +304,6 @@ audio {
     transition: transform 0.3s ease;
     cursor: pointer;
     margin: 0;
-    /* Remove any default margins */
 }
 
 .bento-item:hover {
@@ -374,11 +313,192 @@ audio {
 .bento {
     gap: var(--spacing-md);
     padding: var(--spacing-md) 0;
+
+}
+
+/* --- LE MENU MOBILE --- */
+.mobile-menu {
+    display: none; /* Caché par défaut */
+    flex-direction: column;
+    position: fixed; /* Reste en haut même si on scroll */
+    top: 70px; /* Ajuste selon la hauteur de ta navbar */
+    left: 0;
+    width: 100%;
+    background-color: #1a1a1a !important; /* Couleur sombre forcée */
+    padding: 20px;
+    z-index: 9999; /* Au-dessus de TOUT */
+    border-bottom: 2px solid var(--primary);
+}
+
+/* Quand on clique sur le bento */
+.mobile-menu.open {
+    display: flex !important;
+}
+
+/* Les liens à l'intérieur */
+.mobile-menu .nav-link {
+    color: white !important;
+    padding: 15px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    border-bottom: 1px solid #333;
+}
+/* ==============================================
+   RESPONSIVE
+   ============================================== */
+
+/* --- Tablette (≤ 1024px) --- */
+@media (max-width: 1024px) {
+    .container {
+        max-width: 900px;
+    }
+
+    /* La grille bento passe à 2 colonnes fixes */
+    .grid.bento {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}
+
+/* --- Mobile (≤ 768px) --- */
+@media (max-width: 768px) {
+
+    /* Espacements réduits */
+    .section {
+        padding: var(--spacing-lg) 0;
+    }
+
+    /* Hero moins haut, texte centré */
+    .heroe {
+        min-height: 50vh;
+        padding: var(--spacing-lg) 0;
+    }
+
+    .hero-title {
+        text-align: center;
+    }
+
+    .text-p {
+        text-align: center;
+        margin: 0 auto var(--spacing-md);
+    }
+
+    /* Navbar : logo + boutons restent sur une ligne,
+       on réduit le padding des boutons pour qu'ils tiennent */
+    .navbar {
+        flex-wrap: wrap;
+        gap: var(--spacing-xs);
+        padding: var(--spacing-xs) var(--spacing-sm);
+    }
+
+    .navbar .flex {
+        gap: var(--spacing-xs);
+    }
+
+    .navbar .btn {
+        padding: 0.4rem 0.75rem;
+        font-size: 0.85rem;
+    }
+
+    /* Grille bento : 1 seule colonne sur mobile */
+    .grid.bento {
+        grid-template-columns: 1fr !important;
+    }
+
+    /* Les cartes profil : hauteur réduite sur mobile */
+    .bento-item {
+        height: 250px !important;
+    }
+
+    /* flex-between passe en colonne */
+    .flex-between {
+        flex-direction: column;
+        gap: var(--spacing-md);
+    }
+
+    /* flex-around passe en colonne (utile pour le footer) */
+    .flex-around {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+        text-align: center;
+    }
+
+    /* Boutons en groupe : pleine largeur et en colonne */
+    .btn-group {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: var(--spacing-sm);
+    }
+
+    /* Page profil : le contenu injecté par profile.js
+       utilise .container.section et .media-container
+       — ils s'adaptent automatiquement en pleine largeur */
+    .container.section {
+        padding-left: var(--spacing-sm);
+        padding-right: var(--spacing-sm);
+    }
+
+    /* Image de profil dans la page profil */
+    .media-container img {
+        max-width: 100% !important;
+    }
+
+    /* Footer : liens sociaux en ligne centrée */
+    .footer .container > div {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+        text-align: center;
+    }
+
+    /* Vidéo collective : texte centré */
+    #collective-video-section .text-p {
+        text-align: center;
+    }
+}
+
+/* --- Petit mobile (≤ 480px) --- */
+@media (max-width: 480px) {
+
+    :root {
+        --spacing-md: 1rem;
+        --spacing-lg: 2rem;
+    }
+
+    /* Tous les boutons pleine largeur */
+    .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Sauf les boutons dans la navbar qui restent petits */
+    .navbar .btn {
+        width: auto;
+        padding: 0.35rem 0.6rem;
+        font-size: 0.8rem;
+    }
+
+    /* Titre hero encore plus petit */
+    .hero-title {
+        font-size: clamp(1.5rem, 8vw, 2.5rem);
+    }
+
+    /* Les cartes bento encore plus basses */
+    .bento-item {
+        height: 200px !important;
+    }
+
+    /* Réduire le padding des media-container */
+    .media-container {
+        padding: var(--spacing-xs);
+    }
+
+.bento {
+    gap: var(--spacing-md);
+    padding: var(--spacing-md) 0;
 }
 
 /* =========================
    SESSION PROGRESS PREMIUM
-========================= */
 
 .progress-segment {
 
@@ -422,7 +542,6 @@ audio {
 
 /* =========================
    SESSION CARDS PREMIUM
-========================= */
 
 .session-card {
 
@@ -468,7 +587,6 @@ html {
 
 /* =========================
    VIDEO PULSE EFFECT
-========================= */
 
 .video-wrapper.pulse {
 
