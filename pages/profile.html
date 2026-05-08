@@ -13,10 +13,9 @@
         <a href="../index.html" class="navbar-brand">cVitea</a>
         
         <ul class="nav-menu" id="nav-sections">
-            <!-- Dynamic sections will be injected here -->
         </ul>
 
-        <div class="flex" style="gap: var(--spacing-sm); align-items: center;">
+        <div class="flex" style="gap: var(--spacing-sm); align-items: center; @media (max-width: 768px) { display: none; }">
             <button onclick="window.toggleLanguage()" class="btn btn-outline" style="padding: 0.5rem 1rem;">
                 <span id="lang-text">...</span>
             </button>
@@ -85,6 +84,9 @@
             </div>
         </div>
     </footer>
+
+
+    
 
     <script>
         const currentLang = localStorage.getItem('language') || 'fr';

@@ -186,9 +186,13 @@ function buildPage(profile) {
   document.getElementById("footer-copy").textContent = t("footer");
 
   // ── 5. Video time sync ──────────────────────────────────────────────────
+  let lastIdx = -1;
   video.addEventListener("timeupdate", () => {
     const idx = getActiveSessionIndex(sections, video.currentTime);
-    highlightSession(idx);
+    if (idx !== lastIdx) {
+      highlightSession(idx, true);
+      lastIdx = idx;
+    }
   });
 
   activateSession(0);
@@ -239,7 +243,7 @@ function activateSession(idx, seekVideo = true) {
 }
 
 /** Highlight without seeking video (called from timeupdate) */
-function highlightSession(idx) {
+function highlightSession(idx, shouldPulse = false) {
   document.querySelectorAll(".nav-link").forEach((el) => {
     el.classList.toggle("active", +el.dataset.idx === idx);
   });
@@ -259,11 +263,13 @@ function highlightSession(idx) {
     el.classList.toggle("active", +el.dataset.idx === idx);
   });
 
-  const videoWrapper = document.querySelector(".video-wrapper");
-  if (videoWrapper) {
-    videoWrapper.classList.remove("pulse");
-    void videoWrapper.offsetWidth;
-    videoWrapper.classList.add("pulse");
+  if (shouldPulse) {
+    const videoWrapper = document.querySelector(".video-wrapper");
+    if (videoWrapper) {
+      videoWrapper.classList.remove("pulse");
+      void videoWrapper.offsetWidth;
+      videoWrapper.classList.add("pulse");
+    }
   }
 }
 

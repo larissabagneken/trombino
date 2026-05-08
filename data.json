@@ -268,7 +268,7 @@
         "fr": "Étudiante en ICT — Niveau 2",
         "en": "ICT Student — Level 2"
       },
-      "photo": "../assets/hakima.png",
+      "photo": "assets/hakima.png",
       "skills": [
         "Product Management",
         "Front-End Dev",
@@ -711,7 +711,7 @@
         "fr": "Étudiante en Sécurité Informatique",
         "en": "Cybersecurity Student"
       },
-      "photo": "assets/N-F/ma-photo.jpg",
+      "photo": "assets/N-F/ma-photo.jpeg",
       "skills": [
         "Sécurité Informatique",
         "ICT4D",
