@@ -34,7 +34,11 @@
         "en": "Full-Stack Developer"
       },
       "photo": "https://lh3.googleusercontent.com/aida-public/AB6AXuAQn1Zpdc90UJP_3O2IuAYd7qyd1WCYW_hmCW_8AvqmnB-VJRzCVYzbS1CCMt-renoLiFqMkfJy3v3OkSm8ETexYokaAMj_hVUI7h3ITt0Lu4UpEhWqNHKCV02M6CvtzWftpUzsGmnnlr11y-_EMMTcP1iMHfQf69RrOVejk3S1u0Rp19IJAqyTDYtsg2m6CEtp8tl-jOdyIxk89HLwHCOXLF-RYYbEUCreFUAQSwwUK_d0_-1vRmZ9jfoS6jekoE4V3oVQKKHpRCN4",
-      "skills": ["React", "Node.js", "TypeScript"],
+      "skills": [
+        "React",
+        "Node.js",
+        "TypeScript"
+      ],
       "description": {
         "fr": "Conception de solutions numériques évolutives axées sur la performance et l'expérience utilisateur.",
         "en": "Crafting scalable digital solutions with a focus on performance and user experience."
@@ -54,7 +58,10 @@
                 "institution": "Université de Stanford",
                 "degree": "Master en Médias Numériques",
                 "period": "2018 — 2020",
-                "tags": ["Interaction Homme-Machine", "Éthique des Données"]
+                "tags": [
+                  "Interaction Homme-Machine",
+                  "Éthique des Données"
+                ]
               }
             ],
             "en": [
@@ -62,7 +69,10 @@
                 "institution": "Stanford University",
                 "degree": "Master of Digital Media",
                 "period": "2018 — 2020",
-                "tags": ["Human-Computer Interaction", "Data Ethics"]
+                "tags": [
+                  "Human-Computer Interaction",
+                  "Data Ethics"
+                ]
               }
             ]
           }
@@ -253,23 +263,307 @@
 },
     {
       "id": "elena",
-      "name": "Elena",
+      "name": "Hakima Njimoluh",
       "title": {
-        "fr": "Directrice Créative",
-        "en": "Creative Director"
+        "fr": "Étudiante en ICT — Niveau 2",
+        "en": "ICT Student — Level 2"
       },
-      "photo": "https://lh3.googleusercontent.com/aida-public/AB6AXuD7W2j__aNpRfxgufGydxOTVWL_3Yb2N8VzWpAIxUv6pVBK0nIXCwZ8PXXc7fZoGH4_cKJQUbIprVYL-heXnsQ1LBJctymGC-jAbq1qxiuLJNLZzpOf4XqqlJ_9SakYQMmyKcS4PJNvDGNETW_nHuaOfbB0CPZYzD9fW79jb5IQbuFn-suUde3n5ko6DaI7XO_HjOskw11MbYKWNTVSOSGgcgN4i5dwuzGxASBn-lxK1F9f3J6RHfcmRYNEQgmDU7a1QJr7aVpLkQO",
-      "skills": ["Branding", "Strategy", "Visual Design"],
+      "photo": "../assets/hakima.png",
+      "skills": [
+        "Product Management",
+        "Front-End Dev",
+        "HTML/CSS/JS",
+        "Python",
+        "Java",
+        "PHP"
+      ],
       "description": {
-        "fr": "Donner vie aux visions créatives grâce au storytelling stratégique.",
-        "en": "Bringing creative visions to life through strategic storytelling."
+        "fr": "Étudiante camerounaise en ICT à l'Université de Yaoundé I, passionnée par le développement front-end et le product management. Vision créative, sens du leadership et forte capacité d'adaptation technologique.",
+        "en": "Cameroonian ICT student at the University of Yaoundé I, passionate about front-end development and product management. Creative vision, leadership skills and strong technological adaptability."
       },
       "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "contact": {
+        "phone": "+237 687 393 999",
+        "email": "hakimanadar04@gmail.com",
+        "nationality": "Camerounaise"
+      },
       "sections": [
-        { "id": "academy", "title": { "fr": "Académie", "en": "Academy" }, "timestamp": 0, "content": { "fr": [], "en": [] } },
-        { "id": "profession", "title": { "fr": "Profession", "en": "Profession" }, "timestamp": 45, "content": { "fr": [], "en": [] } },
-        { "id": "experience", "title": { "fr": "Expérience", "en": "Experience" }, "timestamp": 90, "content": { "fr": [], "en": [] } },
-        { "id": "projects", "title": { "fr": "Projets", "en": "Projects" }, "timestamp": 150, "content": { "fr": [], "en": [] } }
+        {
+          "id": "academy",
+          "title": {
+            "fr": "Académie",
+            "en": "Academy"
+          },
+          "timestamp": 0,
+          "content": {
+            "fr": [
+              {
+                "institution": "Université de Yaoundé I",
+                "degree": "ICT — Niveau 2 (en cours)",
+                "period": "2024 — présent",
+                "tags": [
+                  "Informatique",
+                  "Technologie",
+                  "Réseaux"
+                ]
+              },
+              {
+                "institution": "Lycée Classique de Foumban",
+                "degree": "Baccalauréat C",
+                "period": "Session 2023-2024",
+                "tags": [
+                  "Mathématiques",
+                  "Sciences Physiques"
+                ]
+              },
+              {
+                "institution": "Lycée Classique de Foumban",
+                "degree": "Probatoire C",
+                "period": "Session 2022-2023",
+                "tags": [
+                  "Mathématiques",
+                  "Sciences"
+                ]
+              },
+              {
+                "institution": "Lycée Classique de Foumban",
+                "degree": "BEPC",
+                "period": "Session 2020-2021",
+                "tags": [
+                  "Enseignement Secondaire"
+                ]
+              }
+            ],
+            "en": [
+              {
+                "institution": "University of Yaoundé I",
+                "degree": "ICT — Level 2 (ongoing)",
+                "period": "2024 — present",
+                "tags": [
+                  "Computer Science",
+                  "Technology",
+                  "Networks"
+                ]
+              },
+              {
+                "institution": "Lycée Classique de Foumban",
+                "degree": "Baccalauréat C (A-Level equivalent)",
+                "period": "2023-2024 session",
+                "tags": [
+                  "Mathematics",
+                  "Physics"
+                ]
+              },
+              {
+                "institution": "Lycée Classique de Foumban",
+                "degree": "Probatoire C",
+                "period": "2022-2023 session",
+                "tags": [
+                  "Mathematics",
+                  "Sciences"
+                ]
+              },
+              {
+                "institution": "Lycée Classique de Foumban",
+                "degree": "BEPC (Junior Certificate)",
+                "period": "2020-2021 session",
+                "tags": [
+                  "Secondary Education"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "profession",
+          "title": {
+            "fr": "Compétences",
+            "en": "Skills"
+          },
+          "timestamp": 45,
+          "content": {
+            "fr": [
+              {
+                "title": "Compétences Professionnelles",
+                "category": "TECHNIQUE",
+                "description": "Product Management, Développement Front-End",
+                "tags": [
+                  "HTML",
+                  "CSS",
+                  "JavaScript",
+                  "Python",
+                  "Java",
+                  "PHP"
+                ]
+              },
+              {
+                "title": "Habiletés Personnelles & Relationnelles",
+                "category": "SOFT SKILLS",
+                "description": "Vision créative et innovante, Leadership naturel, Adaptabilité technologique, Sens de l'organisation, Consciencieuse et réfléchie, Grande capacité d'écoute, Travail d'équipe",
+                "tags": [
+                  "Leadership",
+                  "Créativité",
+                  "Organisation",
+                  "Écoute",
+                  "Équipe"
+                ]
+              },
+              {
+                "title": "Langues",
+                "category": "COMMUNICATION",
+                "description": "Français (courant), Anglais (notions), Allemand (notions)",
+                "tags": [
+                  "Français",
+                  "Anglais",
+                  "Allemand"
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "Professional Skills",
+                "category": "TECHNICAL",
+                "description": "Product Management, Front-End Development",
+                "tags": [
+                  "HTML",
+                  "CSS",
+                  "JavaScript",
+                  "Python",
+                  "Java",
+                  "PHP"
+                ]
+              },
+              {
+                "title": "Personal & Interpersonal Skills",
+                "category": "SOFT SKILLS",
+                "description": "Creative and innovative vision, Natural leadership, Technological adaptability, Organizational skills, Conscientious and thoughtful, Strong listening skills, Teamwork",
+                "tags": [
+                  "Leadership",
+                  "Creativity",
+                  "Organization",
+                  "Listening",
+                  "Teamwork"
+                ]
+              },
+              {
+                "title": "Languages",
+                "category": "COMMUNICATION",
+                "description": "French (fluent), English (basic), German (basic)",
+                "tags": [
+                  "French",
+                  "English",
+                  "German"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "experience",
+          "title": {
+            "fr": "Contact",
+            "en": "Contact"
+          },
+          "timestamp": 90,
+          "content": {
+            "fr": [
+              {
+                "title": "Coordonnées",
+                "category": "CONTACT",
+                "description": "📧 hakimanadar04@gmail.com\n📞 +237 687 393 999\n🌍 Nationalité : Camerounaise\n🏛️ Université de Yaoundé I",
+                "tags": [
+                  "Cameroun",
+                  "Yaoundé"
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "Contact Details",
+                "category": "CONTACT",
+                "description": "📧 hakimanadar04@gmail.com\n📞 +237 687 393 999\n🌍 Nationality: Cameroonian\n🏛️ University of Yaoundé I",
+                "tags": [
+                  "Cameroon",
+                  "Yaoundé"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "projects",
+          "title": {
+            "fr": "Loisirs",
+            "en": "Hobbies"
+          },
+          "timestamp": 150,
+          "content": {
+            "fr": [
+              {
+                "title": "Lecture",
+                "category": "LOISIRS",
+                "description": "Passionnée de lecture, toujours en quête de nouvelles connaissances et d'horizons littéraires.",
+                "tags": [
+                  "Livres",
+                  "Culture",
+                  "Apprentissage"
+                ]
+              },
+              {
+                "title": "Animés",
+                "category": "LOISIRS",
+                "description": "Fan d'animés japonais, une source d'inspiration créative et narrative.",
+                "tags": [
+                  "Anime",
+                  "Créativité",
+                  "Japon"
+                ]
+              },
+              {
+                "title": "Voyages",
+                "category": "LOISIRS",
+                "description": "La découverte de nouvelles cultures et destinations nourrit ma vision créative et mon ouverture d'esprit.",
+                "tags": [
+                  "Exploration",
+                  "Culture",
+                  "Monde"
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "Reading",
+                "category": "HOBBIES",
+                "description": "Passionate reader, always seeking new knowledge and literary horizons.",
+                "tags": [
+                  "Books",
+                  "Culture",
+                  "Learning"
+                ]
+              },
+              {
+                "title": "Anime",
+                "category": "HOBBIES",
+                "description": "Anime fan — a source of creative and narrative inspiration.",
+                "tags": [
+                  "Anime",
+                  "Creativity",
+                  "Japan"
+                ]
+              },
+              {
+                "title": "Travel",
+                "category": "HOBBIES",
+                "description": "Discovering new cultures and destinations fuels my creative vision and open-mindedness.",
+                "tags": [
+                  "Exploration",
+                  "Culture",
+                  "World"
+                ]
+              }
+            ]
+          }
+        }
       ]
     },
     {
@@ -280,17 +574,65 @@
         "en": "Data Scientist"
       },
       "photo": "https://lh3.googleusercontent.com/aida-public/AB6AXuDt19NDwYT418-YwvX-HKQmxZ5Laf2OdX1q2wZfElcozHvg72og4gz-0GasFP3ymdozDioUqC3JB-NTk-EmUWnbMc757baYLqf1GWijTVAn8Gm5jErgASbE68nUeb8toegCY5Nz2mvZ3xUWqHdbSLsefGuWMbc_QDp_MbDLaP0wEUgqbKkBGHL5oCgdkmlVAGYaS4QFMxLD2wQMjxg-Dk9BllvvTzQbiOOIqmXL6xz_FaiB9M6R5J2Wy0CiwrP0M-VSrj_CQ4-fdsbF",
-      "skills": ["Python", "ML", "SQL"],
+      "skills": [
+        "Python",
+        "ML",
+        "SQL"
+      ],
       "description": {
         "fr": "Décoder des modèles de données complexes pour stimuler l'intelligence d'affaires.",
         "en": "Decoding complex data patterns to drive business intelligence."
       },
       "video": "https://www.w3schools.com/html/movie.mp4",
       "sections": [
-        { "id": "academy", "title": { "fr": "Académie", "en": "Academy" }, "timestamp": 0, "content": { "fr": [], "en": [] } },
-        { "id": "profession", "title": { "fr": "Profession", "en": "Profession" }, "timestamp": 30, "content": { "fr": [], "en": [] } },
-        { "id": "experience", "title": { "fr": "Expérience", "en": "Experience" }, "timestamp": 75, "content": { "fr": [], "en": [] } },
-        { "id": "projects", "title": { "fr": "Projets", "en": "Projects" }, "timestamp": 110, "content": { "fr": [], "en": [] } }
+        {
+          "id": "academy",
+          "title": {
+            "fr": "Académie",
+            "en": "Academy"
+          },
+          "timestamp": 0,
+          "content": {
+            "fr": [],
+            "en": []
+          }
+        },
+        {
+          "id": "profession",
+          "title": {
+            "fr": "Profession",
+            "en": "Profession"
+          },
+          "timestamp": 30,
+          "content": {
+            "fr": [],
+            "en": []
+          }
+        },
+        {
+          "id": "experience",
+          "title": {
+            "fr": "Expérience",
+            "en": "Experience"
+          },
+          "timestamp": 75,
+          "content": {
+            "fr": [],
+            "en": []
+          }
+        },
+        {
+          "id": "projects",
+          "title": {
+            "fr": "Projets",
+            "en": "Projects"
+          },
+          "timestamp": 110,
+          "content": {
+            "fr": [],
+            "en": []
+          }
+        }
       ]
     },
     {
@@ -301,17 +643,65 @@
         "en": "Product Manager"
       },
       "photo": "https://lh3.googleusercontent.com/aida-public/AB6AXuDQEqKsShpFiYLwFKtrk-EO4xLl_Kb12uxdAUQWze4UotqX1GsLraCLo72qN1kCwHbMjeyGQZ1TuECRUKiTQmd60Fl5cyZ7QvnMXv2nX-yM83Hctc-HtRhtICOCaxbfq2uMKYGTNWEY06IHQX-D74y93hIb8tyuTA2gCV2InSfPkhdN5S2Kl6FPA0vKQGCigvsoAyPg1sasnEdVcIs3FRQJLT7YtgZHEY3wJowSXbgemewvw8Nd3ayIdZJuwb7K0BYaDbZGclrJPYRM",
-      "skills": ["Agile", "UX", "Leadership"],
+      "skills": [
+        "Agile",
+        "UX",
+        "Leadership"
+      ],
       "description": {
         "fr": "Diriger le développement de produits avec une approche centrée sur l'utilisateur.",
         "en": "Leading product development with a user-centric approach."
       },
       "video": "https://www.w3schools.com/html/mov_bbb.mp4",
       "sections": [
-        { "id": "academy", "title": { "fr": "Académie", "en": "Academy" }, "timestamp": 0, "content": { "fr": [], "en": [] } },
-        { "id": "profession", "title": { "fr": "Profession", "en": "Profession" }, "timestamp": 20, "content": { "fr": [], "en": [] } },
-        { "id": "experience", "title": { "fr": "Expérience", "en": "Experience" }, "timestamp": 50, "content": { "fr": [], "en": [] } },
-        { "id": "projects", "title": { "fr": "Projets", "en": "Projects" }, "timestamp": 140, "content": { "fr": [], "en": [] } }
+        {
+          "id": "academy",
+          "title": {
+            "fr": "Académie",
+            "en": "Academy"
+          },
+          "timestamp": 0,
+          "content": {
+            "fr": [],
+            "en": []
+          }
+        },
+        {
+          "id": "profession",
+          "title": {
+            "fr": "Profession",
+            "en": "Profession"
+          },
+          "timestamp": 20,
+          "content": {
+            "fr": [],
+            "en": []
+          }
+        },
+        {
+          "id": "experience",
+          "title": {
+            "fr": "Expérience",
+            "en": "Experience"
+          },
+          "timestamp": 50,
+          "content": {
+            "fr": [],
+            "en": []
+          }
+        },
+        {
+          "id": "projects",
+          "title": {
+            "fr": "Projets",
+            "en": "Projects"
+          },
+          "timestamp": 140,
+          "content": {
+            "fr": [],
+            "en": []
+          }
+        }
       ]
     }
   ]
