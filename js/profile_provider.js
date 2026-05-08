@@ -14,7 +14,7 @@ const style_profile_info = 'position: absolute; bottom: 0; left: 0; right: 0; pa
 
 // Update Hero Section
 const heroTitle = document.querySelector('.hero-title');
-const heroSubtitle = document.querySelector('.heroe .text-p');
+const heroSubtitle = document.querySelector('.hero .text-p');
 if (heroTitle && profiles.collective.hero.title[lang]) {
     heroTitle.textContent = profiles.collective.hero.title[lang];
 }

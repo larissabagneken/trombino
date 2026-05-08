@@ -705,141 +705,144 @@
       ]
     },
     {
-  "id": "naomie",
-  "name": "Fouepi Naomie",
-  "title": {
-    "fr": "Étudiante en Sécurité Informatique",
-    "en": "Cybersecurity Student"
-  },
-  "photo": "../assets/N-F/ma-photo.jpg",
-  "skills": [
-    "Sécurité Informatique",
-    "ICT4D",
-    "Cryptographie",
-    "Python",
-    "Java",
-    "SQL",
-    "Web Design"
-  ],
-  "description": {
-    "fr": "Étudiante en L2 à l'Université de Yaoundé I, passionnée par la protection des données et le développement web.",
-    "en": "L2 student at the University of Yaoundé I, passionate about data protection and web development."
-  },
-  "video": "../assets/N-F/ma-video.mp4",
-  "sections": [
-    {
-      "id": "intro",
+      "id": "naomie",
+      "name": "Fouepi Naomie",
       "title": {
-        "fr": "Introduction",
-        "en": "Introduction"
+        "fr": "Étudiante en Sécurité Informatique",
+        "en": "Cybersecurity Student"
       },
-      "timestamp": 0,
-      "content": {
-        "fr": [
-          {
-            "institution": "Université de Yaoundé I",
-            "degree": "Licence 2 — ICT for Development",
-            "period": "En cours",
-            "description": "Option Sécurité Informatique."
-          }
-        ],
-        "en": [
-          {
-            "institution": "University of Yaoundé I",
-            "degree": "Bachelor Year 2 — ICT4D",
-            "period": "In Progress",
-            "description": "Cybersecurity option."
-          }
-        ]
-      }
-    },
-    {
-      "id": "academy",
-      "title": {
-        "fr": "Formation & Compétences",
-        "en": "Education & Skills"
+      "photo": "assets/N-F/ma-photo.jpg",
+      "skills": [
+        "Sécurité Informatique",
+        "ICT4D",
+        "Cryptographie",
+        "Python",
+        "Java",
+        "SQL",
+        "Web Design"
+      ],
+      "description": {
+        "fr": "Étudiante en L2 à l'Université de Yaoundé I, passionnée par la protection des données et le développement web.",
+        "en": "L2 student at the University of Yaoundé I, passionate about data protection and web development."
       },
-      "timestamp": 10,
-      "content": {
-        "fr": [
-          {
-            "title": "Expertise Technique",
-            "description": "Cryptographie, réseaux informatiques, sécurité et développement logiciel.",
-            "tags": ["HTML", "CSS", "JavaScript", "Java", "Python", "SQL"]
-          }
-        ],
-        "en": [
-          {
-            "title": "Technical Expertise",
-            "description": "Cryptography, computer networks, security, and software development.",
-            "tags": ["HTML", "CSS", "JavaScript", "Java", "Python", "SQL"]
-          }
-        ]
-      }
-    },
-    {
-      "id": "projects",
-      "title": {
-        "fr": "Projets de Groupe",
-        "en": "Group Projects"
-      },
-      "timestamp": 30,
-      "content": {
-        "fr": [
-          {
-            "title": "Plateforme d'Inscription",
-            "category": "WEB & SYSTÈME",
-            "description": "Inspirée du système de l'Université de Yaoundé I."
+      "video": "assets/N-F/ma-video.mp4",
+      "sections": [
+        {
+          "id": "intro",
+          "title": {
+            "fr": "Introduction",
+            "en": "Introduction"
           },
-          {
-            "title": "Gestion des Emplois du Temps",
-            "category": "LOGICIEL",
-            "description": "Système pour professeurs et étudiants."
+          "timestamp": 0,
+          "content": {
+            "fr": [
+              {
+                "institution": "Université de Yaoundé I",
+                "degree": "Licence 2 — ICT for Development",
+                "period": "En cours",
+                "description": "Option Sécurité Informatique."
+              }
+            ],
+            "en": [
+              {
+                "institution": "University of Yaoundé I",
+                "degree": "Bachelor Year 2 — ICT4D",
+                "period": "In Progress",
+                "description": "Cybersecurity option."
+              }
+            ]
+          }
+        },
+        {
+          "id": "academy",
+          "title": {
+            "fr": "Formation & Compétences",
+            "en": "Education & Skills"
           },
-          {
-            "title": "Cahier de Charges Numérique",
-            "category": "CONCEPTION",
-            "description": "Digitalisation des spécifications techniques."
+          "timestamp": 10,
+          "content": {
+            "fr": [
+              {
+                "title": "Expertise Technique",
+                "description": "Cryptographie, réseaux informatiques, sécurité et développement logiciel.",
+                "tags": ["HTML", "CSS", "JavaScript", "Java", "Python", "SQL"]
+              }
+            ],
+            "en": [
+              {
+                "title": "Technical Expertise",
+                "description": "Cryptography, computer networks, security, and software development.",
+                "tags": ["HTML", "CSS", "JavaScript", "Java", "Python", "SQL"]
+              }
+            ]
           }
-        ],
-        "en": [
-          {
-            "title": "Registration Platform",
-            "category": "WEB & SYSTEM",
-            "description": "Inspired by the University of Yaoundé I system."
+        },
+        {
+          "id": "projects",
+          "title": {
+            "fr": "Projets de Groupe",
+            "en": "Group Projects"
           },
-          {
-            "title": "Timetable Management",
-            "category": "SOFTWARE",
-            "description": "System for professors and students."
+          "timestamp": 30,
+          "content": {
+            "fr": [
+              {
+                "title": "Plateforme d'Inscription",
+                "category": "WEB & SYSTÈME",
+                "description": "Inspirée du système de l'Université de Yaoundé I."
+              },
+              {
+                "title": "Gestion des Emplois du Temps",
+                "category": "LOGICIEL",
+                "description": "Système pour professeurs et étudiants."
+              },
+              {
+                "title": "Cahier de Charges Numérique",
+                "category": "CONCEPTION",
+                "description": "Digitalisation des spécifications techniques."
+              }
+            ],
+            "en": [
+              {
+                "title": "Registration Platform",
+                "category": "WEB & SYSTEM",
+                "description": "Inspired by the University of Yaoundé I system."
+              },
+              {
+                "title": "Timetable Management",
+                "category": "SOFTWARE",
+                "description": "System for professors and students."
+              },
+              {
+                "title": "Digital Specifications",
+                "category": "DESIGN",
+                "description": "Digitization of technical specifications."
+              }
+            ]
+          }
+        },
+        {
+          "id": "conclusion",
+          "title": {
+            "fr": "Conclusion",
+            "en": "Conclusion"
           },
-          {
-            "title": "Digital Specifications",
-            "category": "DESIGN",
-            "description": "Digitization of technical specifications."
+          "timestamp": 44,
+          "content": {
+            "fr": [
+              {
+                "description": "Passionnée par la construction de solutions utiles et l'apprentissage continu."
+              }
+            ],
+            "en": [
+              {
+                "description": "Passionate about building useful solutions and continuous learning."
+              }
+            ]
           }
-        ]
-      }
-    },
-    {
-      "id": "conclusion",
-      "title": {
-        "fr": "Conclusion",
-        "en": "Conclusion"
-      },
-      "timestamp": 44,
-      "content": {
-        "fr": [
-          {
-            "description": "Passionnée par la construction de solutions utiles et l'apprentissage continu."
-          }
-        ],
-        "en": [
-          {
-            "description": "Passionate about building useful solutions and continuous learning."
-          }
-        ]
-      }
+        }
+      ]
     }
   ]
+
 }
