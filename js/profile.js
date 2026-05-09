@@ -128,7 +128,14 @@ function buildPage(profile) {
       audio.className = "profile-audio";
       const source = document.createElement("source");
       source.src = fixPath(audioSrc);
-      source.type = "audio/ogg";
+      const ext = audioSrc.split(".").pop()?.toLowerCase();
+      if (ext === "ogg") {
+        source.type = "audio/ogg";
+      } else if (ext === "mp3" || ext === "mpa") {
+        source.type = "audio/mpeg";
+      } else if (ext === "m4a") {
+        source.type = "audio/mp4";
+      }
       audio.appendChild(source);
       summaryEl.appendChild(audio);
     }

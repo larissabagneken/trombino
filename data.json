@@ -746,10 +746,10 @@
         "en": "Skills: HTML/CSS/Java, ReactJS, Python, C++, C#."
       },
       "extraText": {
-        "fr": "Bonjour à tous, bonjour prof, vous le savez tous bien, moi c'est Ottam Larissa ! Née un 23 janvier 2008, j'ai tracé ma route jusqu'à obtenir mon Baccalauréat C. Avec ce diplôme en poche, pas question de dormir : à cause de ma passion pour tout ce qui est dynamique et automatique, j'ai décidé de me tourner vers l'informatique, le vrai cœur des choses.\n\nC'est comme ça que j'arrive à l'Université de Yaoundé I, en filière ICT. Aujourd'hui en L2, j'ai déjà développé des compétences qui ne blaguent pas : je jongle avec l'algèbre relationnelle et le SQL pour dompter les bases de données, et je me bats du mieux que je peux pour devenir une fullstack ingénieure.\n\nEntre Django pour mes projets de facturation et Flutter pour mes délires mobiles, je ne m'arrête jamais. Depuis, chez mes parents, je code, je teste et je respecte les consignes des profs à la lettre. Mon objectif ? Devenir une pro du génie logiciel, car pour moi, chaque bug est juste une étape de plus vers le sommet !",
+        "fr": "Bonjour à tous, bonjour prof, vous le savez tous bien, moi c'est Ottam Larissa ! Née un 23 janvier 2008, j'ai tracé ma route jusqu'à obtenir mon Baccalauréat C. Avec ce diplôme en poche, pas question de dormir : à cause de ma passion pour tout ce qui est dynamique et automatique, j'ai décidé de me tourner vers l'informatique, le vrai cœur des choses.\n\nC'est comme ça que j'arrive à l'Université de Yaoundé I, en filière ICT. Aujourd'hui en L2, j'ai déjà développé des compétences qui ne blaguent pas : je jongle avec l'algèbre relationnelle et le SQL pour dompter les bases de données, et je me bats du mieux que je peux pour devenir une fullstack ingénieure.\n\nEntre Django pour mes projets de facturation et Flutter pour mes délires mobiles, je ne m'arrête jamais. Depuis, chez mes parents, je code, je teste et je respecte les consignes des profs à la lettre. Mon objectif ? Devenir une pro du génie logiciel, car pour moi chaque bug est juste une étape de plus vers le sommet !",
         "en": "Hello everyone, hello professor, you all know me well, I'm Ottam Larissa! Born January 23, 2008, I paved my way to earn my Baccalaureate C. With this diploma in hand, there is no question of slowing down: because of my passion for everything dynamic and automated, I chose to turn to computer science, the true heart of things.\n\nThat is how I arrived at the University of Yaoundé I, in the ICT program. Today in L2, I have already developed serious skills: I juggle relational algebra and SQL to tame databases, and I fight as best I can to become a fullstack engineer.\n\nBetween Django for my billing projects and Flutter for my mobile experiments, I never stop. Since then, at my parents' home, I code, I test and I follow professors' instructions to the letter. My goal? To become a software engineering pro, because for me every bug is just one more step toward the top!"
       },
-      "audio": "assets/larissa.ogx",
+      "audio": "assets/larissa.mpa",
       "video": "https://www.w3schools.com/html/mov_bbb.mp4",
       "sections": [
         {
@@ -807,12 +807,12 @@
         "nationality": ""
       },
       "academicSummary": {
-        "fr": "À compléter.",
-        "en": "To complete."
+        "fr": "Licence 2 — ICT for Development à Université de Yaoundé I",
+        "en": "L2 student at the University of Yaoundé I, passionate about data protection and web development."
       },
       "hobbies": {
-        "fr": "À compléter.",
-        "en": "To complete."
+        "fr": "J'aime la lecture,regarder des films,apprendre de nouveau language.",
+        "en": "I like reading, watching movies, and learning new languages."
       }
     },
     {
