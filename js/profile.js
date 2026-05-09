@@ -16,6 +16,9 @@ const t = (key) =>
     noContent: { fr: "Aucun contenu disponible.", en: "No content available." },
     jumpTo: { fr: "Aller à", en: "Jump to" },
     footer: { fr: "© 2024 cVitea. Tous droits réservés.", en: "© 2024 cVitea. All rights reserved." },
+    academicPath: { fr: "Parcours académique", en: "Academic path" },
+    hobbies: { fr: "Loisirs", en: "Hobbies" },
+    contact: { fr: "Contact", en: "Contact" },
   }[key][lang]);
 
 /** Formate les secondes en mm:ss */
@@ -73,6 +76,64 @@ function buildPage(profile) {
   const video = document.getElementById("profile-video");
   document.getElementById("video-source").src = fixPath(profile.video);
   video.load();
+
+  const summaryEl = document.getElementById("video-summary");
+  const videoDescription = profile.videoDescription?.[lang] || profile.description?.[lang] || "";
+  const academicSummary = profile.academicSummary?.[lang] || profile.academicSummary || "";
+  const hobbiesText = profile.hobbies?.[lang] || profile.hobbies || "";
+  const extraText = profile.extraText?.[lang] || profile.extraText || "";
+  const audioSrc = profile.audio || "";
+  const contact = profile.contact || {};
+  const contactParts = [];
+  if (contact.email) contactParts.push(contact.email);
+  if (contact.phone) contactParts.push(contact.phone);
+  if (contact.nationality) contactParts.push(contact.nationality);
+  const contactText = contactParts.join(" • ");
+
+  if (summaryEl) {
+    summaryEl.innerHTML = "";
+    if (videoDescription) {
+      const p = document.createElement("p");
+      p.className = "summary-text";
+      p.textContent = videoDescription;
+      summaryEl.appendChild(p);
+    }
+    if (academicSummary) {
+      const p = document.createElement("p");
+      p.className = "summary-sub";
+      p.textContent = `${t("academicPath")} : ${academicSummary}`;
+      summaryEl.appendChild(p);
+    }
+    if (hobbiesText) {
+      const p = document.createElement("p");
+      p.className = "summary-sub";
+      p.textContent = `${t("hobbies")} : ${hobbiesText}`;
+      summaryEl.appendChild(p);
+    }
+    if (contactText) {
+      const p = document.createElement("p");
+      p.className = "summary-sub";
+      p.textContent = `${t("contact")} : ${contactText}`;
+      summaryEl.appendChild(p);
+    }
+    if (extraText) {
+      const p = document.createElement("p");
+      p.className = "summary-extra";
+      p.textContent = extraText;
+      summaryEl.appendChild(p);
+    }
+    if (audioSrc) {
+      const audio = document.createElement("audio");
+      audio.controls = true;
+      audio.className = "profile-audio";
+      const source = document.createElement("source");
+      source.src = fixPath(audioSrc);
+      source.type = "audio/ogg";
+      audio.appendChild(source);
+      summaryEl.appendChild(audio);
+    }
+    summaryEl.style.display = summaryEl.childElementCount ? "block" : "none";
+  }
 
   // ── 3. Sessions ──────────────────────────────────────────────────────────
   const sections = profile.sections;

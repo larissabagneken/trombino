@@ -43,13 +43,17 @@
         "fr": "Conception de solutions numériques évolutives axées sur la performance et l'expérience utilisateur.",
         "en": "Crafting scalable digital solutions with a focus on performance and user experience."
       },
+      "videoDescription": {
+        "fr": "Compétences : React, Node.js, TypeScript. Parcours : Master en médias numériques à Stanford, orienté UX, data et produit.",
+        "en": "Skills: React, Node.js, TypeScript. Background: Master's in Digital Media from Stanford, focused on UX, data, and product strategy."
+      },
       "video": "assets/videos/joel.mp4",
       "sections": [
         {
-          "id": "academy",
+          "id": "intro",
           "title": {
-            "fr": "Académie",
-            "en": "Academy"
+            "fr": "Introduction",
+            "en": "Introduction"
           },
           "timestamp": 0,
           "content": {
@@ -78,10 +82,10 @@
           }
         },
         {
-          "id": "profession",
+          "id": "academy",
           "title": {
-            "fr": "Profession",
-            "en": "Profession"
+            "fr": "Formation & Compétences",
+            "en": "Education & Skills"
           },
           "timestamp": 3,
           "content": {
@@ -104,10 +108,10 @@
           }
         },
         {
-          "id": "experience",
+          "id": "projects",
           "title": {
-            "fr": "Expérience",
-            "en": "Experience"
+            "fr": "Projets de Groupe",
+            "en": "Group Projects"
           },
           "timestamp": 6,
           "content": {
@@ -130,10 +134,10 @@
           }
         },
         {
-          "id": "projects",
+          "id": "conclusion",
           "title": {
-            "fr": "Projets",
-            "en": "Projects"
+            "fr": "Conclusion",
+            "en": "Conclusion"
           },
           "timestamp": 12,
           "content": {
@@ -153,114 +157,168 @@
             ]
           }
         }
-      ]
-    },
-
-    {
-  "id": "joel",
-  "name": "Joel",
-  "title": {
-    "fr": "Développeur Fullstack Python & Java",
-    "en": "Fullstack Python & Java Developer"
-  },
-  "photo": "assets/images/joel.jpg",
-  "skills": ["Python", "Java", "Django", "Spring"],
-  "description": {
-    "fr": "Développeur passionné spécialisé dans la création d'applications et sites web modernes et performants.",
-    "en": "Passionate developer focused on building modern and high-performance applications."
-  },
-  "video": "assets/vidéos/joel.mp4",
-  "sections": [
-    {
-      "id": "academy",
-      "title": {
-        "fr": "Académie",
-        "en": "Academy"
+      ],
+      "contact": {
+        "email": "",
+        "phone": "",
+        "nationality": ""
       },
-      "timestamp": 0,
-      "content": {
-        "fr": [
-          {
-            "institution": "Université de Yaoundé 1 / ICT4D",
-            "degree": "Développement Logiciel",
-            "period": "2026 — Présent",
-            "tags": ["Python", "Java", "Flutter", "Web", "Mobile"]
-          }
-        ],
-        "en": [
-          {
-            "institution": "University  of Yaoundé 1 / ICT4D",
-            "degree": "Software Development",
-            "period": "2026 — Present",
-            "tags": ["Python", "Java", "Flutter", "Web", "Mobile"]
-          }
-        ]
+      "academicSummary": {
+        "fr": "Master en Médias Numériques à Université de Stanford",
+        "en": "To complete."
+      },
+      "hobbies": {
+        "fr": "À compléter.",
+        "en": "To complete."
       }
     },
     {
-      "id": "profession",
+      "id": "joel",
+      "name": "Joel",
       "title": {
-        "fr": "Profession",
-        "en": "Profession"
+        "fr": "Développeur Fullstack Python & Java",
+        "en": "Fullstack Python & Java Developer"
       },
-      "timestamp": 30,
-      "content": {
-        "fr": [
-          {
-            "company": "Projet Personnel",
-            "role": "Développeur Full-Stack",
-            "period": "Présent",
-            "description": "Création d'applications mobiles et web modernes avec Flutter et React ainsi que Python et Java."
+      "photo": "assets/images/joel.jpg",
+      "skills": [
+        "Python",
+        "Java",
+        "Django",
+        "Spring"
+      ],
+      "description": {
+        "fr": "Développeur passionné spécialisé dans la création d'applications et sites web modernes et performants.",
+        "en": "Passionate developer focused on building modern and high-performance applications."
+      },
+      "videoDescription": {
+        "fr": "Compétences : Python, Java, Django, Spring. Étudiante en développement logiciel à l'Université de Yaoundé I, avec un intérêt marqué pour les applications web et mobiles.",
+        "en": "Skills: Python, Java, Django, Spring. Studying software development at the University of Yaoundé I, with a strong interest in web and mobile applications."
+      },
+      "video": "assets/vidéos/joel.mp4",
+      "sections": [
+        {
+          "id": "intro",
+          "title": {
+            "fr": "Introduction",
+            "en": "Introduction"
+          },
+          "timestamp": 0,
+          "content": {
+            "fr": [
+              {
+                "institution": "Université de Yaoundé 1 / ICT4D",
+                "degree": "Développement Logiciel",
+                "period": "2026 — Présent",
+                "tags": [
+                  "Python",
+                  "Java",
+                  "Flutter",
+                  "Web",
+                  "Mobile"
+                ]
+              }
+            ],
+            "en": [
+              {
+                "institution": "University  of Yaoundé 1 / ICT4D",
+                "degree": "Software Development",
+                "period": "2026 — Present",
+                "tags": [
+                  "Python",
+                  "Java",
+                  "Flutter",
+                  "Web",
+                  "Mobile"
+                ]
+              }
+            ]
           }
-        ],
-        "en": [
-          {
-            "company": "Personal Project",
-            "role": "Full-Stack Developer",
-            "period": "Present",
-            "description": "Building modern mobile and web applications using Flutter and React."
+        },
+        {
+          "id": "academy",
+          "title": {
+            "fr": "Formation & Compétences",
+            "en": "Education & Skills"
+          },
+          "timestamp": 30,
+          "content": {
+            "fr": [
+              {
+                "company": "Projet Personnel",
+                "role": "Développeur Full-Stack",
+                "period": "Présent",
+                "description": "Création d'applications mobiles et web modernes avec Flutter et React ainsi que Python et Java."
+              }
+            ],
+            "en": [
+              {
+                "company": "Personal Project",
+                "role": "Full-Stack Developer",
+                "period": "Present",
+                "description": "Building modern mobile and web applications using Flutter and React."
+              }
+            ]
           }
-        ]
+        },
+        {
+          "id": "projects",
+          "title": {
+            "fr": "Projets de Groupe",
+            "en": "Group Projects"
+          },
+          "timestamp": 60,
+          "content": {
+            "fr": [
+              {
+                "description": "Expérience en développement de projets personnels et contributions à des projets open-source sur GitHub."
+              }
+            ],
+            "en": [
+              {
+                "description": "Experience in developing personal projects and contributing to open-source projects on GitHub."
+              }
+            ]
+          }
+        },
+        {
+          "id": "conclusion",
+          "title": {
+            "fr": "Conclusion",
+            "en": "Conclusion"
+          },
+          "timestamp": 120,
+          "content": {
+            "fr": [
+              {
+                "title": "Mon App Portfolio (cVitea)",
+                "category": "HTML/CSS/JS",
+                "image": "assets/images/project1.jpg"
+              }
+            ],
+            "en": [
+              {
+                "title": "My Portfolio App (cVitea)",
+                "category": "HTML/CSS/JS",
+                "image": "assets/images/project1.jpg"
+              }
+            ]
+          }
+        }
+      ],
+      "contact": {
+        "email": "",
+        "phone": "",
+        "nationality": ""
+      },
+      "academicSummary": {
+        "fr": "Développement Logiciel à Université de Yaoundé 1 / ICT4D",
+        "en": "To complete."
+      },
+      "hobbies": {
+        "fr": "À compléter.",
+        "en": "To complete."
       }
     },
-    {
-      "id": "experience",
-      "title": {
-        "fr": "Expérience",
-        "en": "Experience"
-      },
-      "timestamp": 60,
-      "content": {
-        "fr": [{"description": "Expérience en développement de projets personnels et contributions à des projets open-source sur GitHub."}],
-        "en": [ {"description": "Experience in developing personal projects and contributing to open-source projects on GitHub."}]
-      }
-    },
-    {
-      "id": "projects",
-      "title": {
-        "fr": "Projets",
-        "en": "Projects"
-      },
-      "timestamp": 120,
-      "content": {
-        "fr": [
-          {
-            "title": "Mon App Portfolio (cVitea)",
-            "category": "HTML/CSS/JS",
-            "image": "assets/images/project1.jpg"
-          }
-        ],
-        "en": [
-          {
-            "title": "My Portfolio App (cVitea)",
-            "category": "HTML/CSS/JS",
-            "image": "assets/images/project1.jpg"
-          }
-        ]
-      }
-    }
-  ]
-},
     {
       "id": "elena",
       "name": "Hakima Njimoluh",
@@ -281,6 +339,10 @@
         "fr": "Étudiante camerounaise en ICT à l'Université de Yaoundé I, passionnée par le développement front-end et le product management. Vision créative, sens du leadership et forte capacité d'adaptation technologique.",
         "en": "Cameroonian ICT student at the University of Yaoundé I, passionate about front-end development and product management. Creative vision, leadership skills and strong technological adaptability."
       },
+      "videoDescription": {
+        "fr": "Étudiante camerounaise en ICT à l'Université de Yaoundé I, passionnée par le développement front-end et le product management. Vision créative, sens du leadership et forte capacité d'adaptation technologique.",
+        "en": "Cameroonian ICT student at the University of Yaoundé I, passionate about front-end development and product management. Creative vision, leadership skills and strong technological adaptability."
+      },
       "video": "https://www.w3schools.com/html/mov_bbb.mp4",
       "contact": {
         "phone": "+237 687 393 999",
@@ -289,10 +351,10 @@
       },
       "sections": [
         {
-          "id": "academy",
+          "id": "intro",
           "title": {
-            "fr": "Académie",
-            "en": "Academy"
+            "fr": "Introduction",
+            "en": "Introduction"
           },
           "timestamp": 0,
           "content": {
@@ -375,10 +437,10 @@
           }
         },
         {
-          "id": "profession",
+          "id": "academy",
           "title": {
-            "fr": "Compétences",
-            "en": "Skills"
+            "fr": "Formation & Compétences",
+            "en": "Education & Skills"
           },
           "timestamp": 45,
           "content": {
@@ -459,10 +521,10 @@
           }
         },
         {
-          "id": "experience",
+          "id": "projects",
           "title": {
-            "fr": "Contact",
-            "en": "Contact"
+            "fr": "Projets de Groupe",
+            "en": "Group Projects"
           },
           "timestamp": 90,
           "content": {
@@ -491,10 +553,10 @@
           }
         },
         {
-          "id": "projects",
+          "id": "conclusion",
           "title": {
-            "fr": "Loisirs",
-            "en": "Hobbies"
+            "fr": "Conclusion",
+            "en": "Conclusion"
           },
           "timestamp": 150,
           "content": {
@@ -564,7 +626,15 @@
             ]
           }
         }
-      ]
+      ],
+      "academicSummary": {
+        "fr": "ICT — Niveau 2 (en cours) à Université de Yaoundé I",
+        "en": "To complete."
+      },
+      "hobbies": {
+        "fr": "Lecture, Animés, Voyages",
+        "en": "Reading, Anime, Travel"
+      }
     },
     {
       "id": "marcus",
@@ -583,13 +653,17 @@
         "fr": "Décoder des modèles de données complexes pour stimuler l'intelligence d'affaires.",
         "en": "Decoding complex data patterns to drive business intelligence."
       },
+      "videoDescription": {
+        "fr": "Décoder des modèles de données complexes pour stimuler l'intelligence d'affaires.",
+        "en": "Decoding complex data patterns to drive business intelligence."
+      },
       "video": "https://www.w3schools.com/html/movie.mp4",
       "sections": [
         {
-          "id": "academy",
+          "id": "intro",
           "title": {
-            "fr": "Académie",
-            "en": "Academy"
+            "fr": "Introduction",
+            "en": "Introduction"
           },
           "timestamp": 0,
           "content": {
@@ -598,10 +672,10 @@
           }
         },
         {
-          "id": "profession",
+          "id": "academy",
           "title": {
-            "fr": "Profession",
-            "en": "Profession"
+            "fr": "Formation & Compétences",
+            "en": "Education & Skills"
           },
           "timestamp": 30,
           "content": {
@@ -610,10 +684,10 @@
           }
         },
         {
-          "id": "experience",
+          "id": "projects",
           "title": {
-            "fr": "Expérience",
-            "en": "Experience"
+            "fr": "Projets de Groupe",
+            "en": "Group Projects"
           },
           "timestamp": 75,
           "content": {
@@ -622,10 +696,10 @@
           }
         },
         {
-          "id": "projects",
+          "id": "conclusion",
           "title": {
-            "fr": "Projets",
-            "en": "Projects"
+            "fr": "Conclusion",
+            "en": "Conclusion"
           },
           "timestamp": 110,
           "content": {
@@ -633,32 +707,56 @@
             "en": []
           }
         }
-      ]
+      ],
+      "contact": {
+        "email": "",
+        "phone": "",
+        "nationality": ""
+      },
+      "academicSummary": {
+        "fr": "À compléter.",
+        "en": "To complete."
+      },
+      "hobbies": {
+        "fr": "À compléter.",
+        "en": "To complete."
+      }
     },
     {
       "id": "sarah",
-      "name": "Sarah",
+      "name": "OTTAM Larissa",
       "title": {
-        "fr": "Chef de Produit",
-        "en": "Product Manager"
+        "fr": "Développeur Frontent",
+        "en": "Frontend Developer"
       },
-      "photo": "https://lh3.googleusercontent.com/aida-public/AB6AXuDQEqKsShpFiYLwFKtrk-EO4xLl_Kb12uxdAUQWze4UotqX1GsLraCLo72qN1kCwHbMjeyGQZ1TuECRUKiTQmd60Fl5cyZ7QvnMXv2nX-yM83Hctc-HtRhtICOCaxbfq2uMKYGTNWEY06IHQX-D74y93hIb8tyuTA2gCV2InSfPkhdN5S2Kl6FPA0vKQGCigvsoAyPg1sasnEdVcIs3FRQJLT7YtgZHEY3wJowSXbgemewvw8Nd3ayIdZJuwb7K0BYaDbZGclrJPYRM",
+      "photo": "assets/images/larissa.jpg",
       "skills": [
-        "Agile",
-        "UX",
-        "Leadership"
+        "HTML/CSS/Java",
+        "ReactJS",
+        "Python",
+        "C++",
+        "C#"
       ],
       "description": {
-        "fr": "Diriger le développement de produits avec une approche centrée sur l'utilisateur.",
-        "en": "Leading product development with a user-centric approach."
+        "fr": "Développeur Frontend spécialisé dans les interfaces performantes et modernes.",
+        "en": "Frontend developer specializing in modern and performant user interfaces."
       },
+      "videoDescription": {
+        "fr": "Compétences : HTML/CSS/Java, ReactJS, Python, C++, C#.",
+        "en": "Skills: HTML/CSS/Java, ReactJS, Python, C++, C#."
+      },
+      "extraText": {
+        "fr": "Bonjour à tous, bonjour prof, vous le savez tous bien, moi c'est Ottam Larissa ! Née un 23 janvier 2008, j'ai tracé ma route jusqu'à obtenir mon Baccalauréat C. Avec ce diplôme en poche, pas question de dormir : à cause de ma passion pour tout ce qui est dynamique et automatique, j'ai décidé de me tourner vers l'informatique, le vrai cœur des choses.\n\nC'est comme ça que j'arrive à l'Université de Yaoundé I, en filière ICT. Aujourd'hui en L2, j'ai déjà développé des compétences qui ne blaguent pas : je jongle avec l'algèbre relationnelle et le SQL pour dompter les bases de données, et je me bats du mieux que je peux pour devenir une fullstack ingénieure.\n\nEntre Django pour mes projets de facturation et Flutter pour mes délires mobiles, je ne m'arrête jamais. Depuis, chez mes parents, je code, je teste et je respecte les consignes des profs à la lettre. Mon objectif ? Devenir une pro du génie logiciel, car pour moi, chaque bug est juste une étape de plus vers le sommet !",
+        "en": "Hello everyone, hello professor, you all know me well, I'm Ottam Larissa! Born January 23, 2008, I paved my way to earn my Baccalaureate C. With this diploma in hand, there is no question of slowing down: because of my passion for everything dynamic and automated, I chose to turn to computer science, the true heart of things.\n\nThat is how I arrived at the University of Yaoundé I, in the ICT program. Today in L2, I have already developed serious skills: I juggle relational algebra and SQL to tame databases, and I fight as best I can to become a fullstack engineer.\n\nBetween Django for my billing projects and Flutter for my mobile experiments, I never stop. Since then, at my parents' home, I code, I test and I follow professors' instructions to the letter. My goal? To become a software engineering pro, because for me every bug is just one more step toward the top!"
+      },
+      "audio": "assets/larissa.ogx",
       "video": "https://www.w3schools.com/html/mov_bbb.mp4",
       "sections": [
         {
-          "id": "academy",
+          "id": "intro",
           "title": {
-            "fr": "Académie",
-            "en": "Academy"
+            "fr": "Introduction",
+            "en": "Introduction"
           },
           "timestamp": 0,
           "content": {
@@ -667,10 +765,10 @@
           }
         },
         {
-          "id": "profession",
+          "id": "academy",
           "title": {
-            "fr": "Profession",
-            "en": "Profession"
+            "fr": "Formation & Compétences",
+            "en": "Education & Skills"
           },
           "timestamp": 20,
           "content": {
@@ -679,10 +777,10 @@
           }
         },
         {
-          "id": "experience",
+          "id": "projects",
           "title": {
-            "fr": "Expérience",
-            "en": "Experience"
+            "fr": "Projets de Groupe",
+            "en": "Group Projects"
           },
           "timestamp": 50,
           "content": {
@@ -691,10 +789,10 @@
           }
         },
         {
-          "id": "projects",
+          "id": "conclusion",
           "title": {
-            "fr": "Projets",
-            "en": "Projects"
+            "fr": "Conclusion",
+            "en": "Conclusion"
           },
           "timestamp": 140,
           "content": {
@@ -702,7 +800,20 @@
             "en": []
           }
         }
-      ]
+      ],
+      "contact": {
+        "email": "",
+        "phone": "",
+        "nationality": ""
+      },
+      "academicSummary": {
+        "fr": "À compléter.",
+        "en": "To complete."
+      },
+      "hobbies": {
+        "fr": "À compléter.",
+        "en": "To complete."
+      }
     },
     {
       "id": "naomie",
@@ -722,6 +833,10 @@
         "Web Design"
       ],
       "description": {
+        "fr": "Étudiante en L2 à l'Université de Yaoundé I, passionnée par la protection des données et le développement web.",
+        "en": "L2 student at the University of Yaoundé I, passionate about data protection and web development."
+      },
+      "videoDescription": {
         "fr": "Étudiante en L2 à l'Université de Yaoundé I, passionnée par la protection des données et le développement web.",
         "en": "L2 student at the University of Yaoundé I, passionate about data protection and web development."
       },
@@ -765,14 +880,28 @@
               {
                 "title": "Expertise Technique",
                 "description": "Cryptographie, réseaux informatiques, sécurité et développement logiciel.",
-                "tags": ["HTML", "CSS", "JavaScript", "Java", "Python", "SQL"]
+                "tags": [
+                  "HTML",
+                  "CSS",
+                  "JavaScript",
+                  "Java",
+                  "Python",
+                  "SQL"
+                ]
               }
             ],
             "en": [
               {
                 "title": "Technical Expertise",
                 "description": "Cryptography, computer networks, security, and software development.",
-                "tags": ["HTML", "CSS", "JavaScript", "Java", "Python", "SQL"]
+                "tags": [
+                  "HTML",
+                  "CSS",
+                  "JavaScript",
+                  "Java",
+                  "Python",
+                  "SQL"
+                ]
               }
             ]
           }
@@ -841,7 +970,20 @@
             ]
           }
         }
-      ]
+      ],
+      "contact": {
+        "email": "",
+        "phone": "",
+        "nationality": ""
+      },
+      "academicSummary": {
+        "fr": "Licence 2 — ICT for Development à Université de Yaoundé I",
+        "en": "To complete."
+      },
+      "hobbies": {
+        "fr": "À compléter.",
+        "en": "To complete."
+      }
     },
     {
       "id": "Destiny",
@@ -862,6 +1004,10 @@
         "fr": "Étudiant en L2 à l'Université de Yaoundé I, passionnée par la protection des données et le développement web.",
         "en": "L2 student at the University of Yaoundé I, passionate about data protection and web development."
       },
+      "videoDescription": {
+        "fr": "Étudiant en L2 à l'Université de Yaoundé I, passionnée par la protection des données et le développement web.",
+        "en": "L2 student at the University of Yaoundé I, passionate about data protection and web development."
+      },
       "video": "assets/vidéos/destiny-video.mp4",
       "sections": [
         {
@@ -874,12 +1020,12 @@
           "content": {
             "fr": [
               {
-                "explication":"Explication en detail de fast api"
+                "explication": "Explication en detail de fast api"
               }
             ],
             "en": [
               {
-                "explanation":"Full explanation on what fast api is"
+                "explanation": "Full explanation on what fast api is"
               }
             ]
           }
@@ -894,12 +1040,12 @@
           "content": {
             "fr": [
               {
-                "Details":"fast api et un web framework permetent de cree des restfull api modern"
+                "Details": "fast api et un web framework permetent de cree des restfull api modern"
               }
             ],
             "en": [
               {
-                "About":"fast api is web framework for building morden restfullapi"
+                "About": "fast api is web framework for building morden restfullapi"
               }
             ]
           }
@@ -968,8 +1114,20 @@
             ]
           }
         }
-      ]
+      ],
+      "contact": {
+        "email": "",
+        "phone": "",
+        "nationality": ""
+      },
+      "academicSummary": {
+        "fr": "À compléter.",
+        "en": "To complete."
+      },
+      "hobbies": {
+        "fr": "À compléter.",
+        "en": "To complete."
+      }
     }
   ]
-
 }
